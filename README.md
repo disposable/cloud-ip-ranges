@@ -15,7 +15,7 @@ which shows their assigned IP ranges.
 | Active IPv6 /64 subnets | **66,439,489,095,405** (392,768 ranges) |
 | Retired IPv4 (≤ 4 weeks) | 40,708,370 addresses (12,526 subnets) |
 | Retired IPv6 (≤ 4 weeks) | 1,049,038,160,779 /64s (701 ranges) |
-| Last crawled | 2026-11-29 05:55 UTC |
+| Last crawled | 2026-11-29 05:58 UTC |
 <!-- STATS_END -->
 
 ## Data sources
