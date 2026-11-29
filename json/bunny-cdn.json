@@ -4,13 +4,13 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-27T06:43:50.958898",
+  "generated_at": "2026-11-29T05:37:46.475305",
   "source_updated_at": null,
   "source": [
     "https://bunnycdn.com/api/system/edgeserverlist/plain",
     "https://bunnycdn.com/api/system/edgeserverlist/IPv6/plain"
   ],
-  "last_update": "2026-11-27T06:43:50.958898",
+  "last_update": "2026-11-29T05:37:46.475305",
   "ipv4": [
     "102.219.126.20/32",
     "102.67.138.155/32",
@@ -495,7 +495,6 @@
     "64.185.232.178/32",
     "64.185.232.194/32",
     "64.185.232.82/32",
-    "64.185.234.114/32",
     "64.185.235.90/32",
     "65.20.82.179/32",
     "65.20.89.175/32",
@@ -617,10 +616,10 @@
     "94.130.68.122/32",
     "94.20.154.22/32",
     "94.46.27.186/32",
+    "64.185.234.114/32",
     "156.59.66.182/32",
     "185.180.12.68/32",
-    "158.51.123.205/32",
-    "195.201.81.217/32"
+    "158.51.123.205/32"
   ],
   "ipv6": [
     "2001:19f0:c000:c8cd:5400:5ff:fe7a:fb7/128",
@@ -979,18 +978,22 @@
       "url": "https://bunnycdn.com/api/system/edgeserverlist/plain",
       "status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "etag": "W/\"3c63b304-7ffd-4c30-8d8b-dd6f28da6ba8\"",
+      "etag": "W/\"4557267d-fecc-4c2b-80e7-dc781852e7b8\"",
       "last_modified": null
     },
     {
       "url": "https://bunnycdn.com/api/system/edgeserverlist/IPv6/plain",
       "status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "etag": "W/\"c77a810a-96b7-4683-ba8d-16ffea1c6053\"",
+      "etag": "W/\"fa215621-853f-4961-a611-3ffddbadbf12\"",
       "last_modified": null
     }
   ],
   "details_ipv4": [
+    {
+      "address": "64.185.234.114/32",
+      "retired_at": "2026-11-29T05:55:53.390316+00:00"
+    },
     {
       "address": "156.59.66.182/32",
       "retired_at": "2026-11-21T05:53:52.832580+00:00"
@@ -1002,10 +1005,6 @@
     {
       "address": "158.51.123.205/32",
       "retired_at": "2026-11-25T07:17:06.934757+00:00"
-    },
-    {
-      "address": "195.201.81.217/32",
-      "retired_at": "2026-11-01T04:40:33.675158+00:00"
     }
   ],
   "details_ipv6": [
