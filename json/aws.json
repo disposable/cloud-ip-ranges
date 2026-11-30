@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-29T05:37:42.483034",
-  "source_updated_at": "2026-11-28-16-57-05",
+  "generated_at": "2026-11-30T06:10:16.756443",
+  "source_updated_at": "2026-11-30-03-37-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-11-28-16-57-05",
+  "last_update": "2026-11-30-03-37-05",
   "ipv4": [
     "1.178.1.0/24",
     "1.178.10.0/24",
@@ -44,6 +44,7 @@
     "1.178.7.0/24",
     "1.178.72.0/21",
     "1.178.8.0/24",
+    "1.178.86.0/24",
     "1.178.88.0/24",
     "1.178.89.0/24",
     "1.178.9.0/24",
@@ -7977,7 +7978,6 @@
     "99.87.32.0/22",
     "99.87.4.0/22",
     "99.87.8.0/21",
-    "1.178.86.0/24",
     "72.150.0.0/23",
     "72.150.16.0/23",
     "72.150.8.0/23",
@@ -34181,6 +34181,12 @@
       "network_border_group": "us-west-2"
     },
     {
+      "address": "1.178.86.0/24",
+      "service": "EC2",
+      "region": "ap-southeast-3",
+      "network_border_group": "ap-southeast-3"
+    },
+    {
       "address": "1.178.172.0/23",
       "service": "GLOBALACCELERATOR",
       "region": "GLOBAL",
@@ -59339,10 +59345,6 @@
       "network_border_group": "us-east-1"
     },
     {
-      "address": "1.178.86.0/24",
-      "retired_at": "2026-11-27T07:21:54.146590+00:00"
-    },
-    {
       "address": "72.150.0.0/23",
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
@@ -80660,8 +80662,8 @@
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "status": 200,
       "content_type": "application/json",
-      "etag": "\"1df13464f859821f2cdd6e4323a8687f\"",
-      "last_modified": "Sat, 28 Nov 2026 18:56:00 GMT"
+      "etag": "\"9e8059c7f8245c751d2510d705d3faaf\"",
+      "last_modified": "Mon, 30 Nov 2026 05:27:04 GMT"
     }
   ]
 }

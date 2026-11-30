@@ -2,7 +2,6 @@ Type,Address,category,endpointId,required,serviceArea,tcpPorts,udpPorts
 IPv4,13.107.6.152/31,Optimize,1,True,Exchange,"80,443",443
 IPv4,13.107.18.10/31,Optimize,1,True,Exchange,"80,443",443
 IPv4,13.107.128.0/22,Optimize,1,True,Exchange,"80,443",443
-IPv4,23.103.160.0/20,Optimize,1,True,Exchange,"80,443",443
 IPv4,40.96.0.0/13,Optimize,1,True,Exchange,"80,443",443
 IPv4,40.104.0.0/15,Optimize,1,True,Exchange,"80,443",443
 IPv4,52.96.0.0/14,Optimize,1,True,Exchange,"80,443",443
@@ -13,7 +12,6 @@ IPv4,204.79.197.215/32,Optimize,1,True,Exchange,"80,443",443
 IPv4,13.107.6.152/31,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv4,13.107.18.10/31,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv4,13.107.128.0/22,Allow,2,False,Exchange,"143, 587, 993, 995",
-IPv4,23.103.160.0/20,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv4,40.96.0.0/13,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv4,40.104.0.0/15,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv4,52.96.0.0/14,Allow,2,False,Exchange,"143, 587, 993, 995",
@@ -50,7 +48,7 @@ IPv4,20.231.128.0/19,Allow,56,True,Common,"80,443",
 IPv4,40.126.0.0/18,Allow,56,True,Common,"80,443",
 IPv4,13.107.6.192/32,Allow,64,True,Common,443,
 IPv4,13.107.9.192/32,Allow,64,True,Common,443,
-IPv6,2603:1006::/40,Optimize,1,True,Exchange,"80,443",443
+IPv6,2603:1006::/36,Optimize,1,True,Exchange,"80,443",443
 IPv6,2603:1016::/36,Optimize,1,True,Exchange,"80,443",443
 IPv6,2603:1026::/36,Optimize,1,True,Exchange,"80,443",443
 IPv6,2603:1036::/36,Optimize,1,True,Exchange,"80,443",443
@@ -66,7 +64,7 @@ IPv6,2620:1ec:8f0::/46,Optimize,1,True,Exchange,"80,443",443
 IPv6,2620:1ec:900::/46,Optimize,1,True,Exchange,"80,443",443
 IPv6,2620:1ec:a92::152/128,Optimize,1,True,Exchange,"80,443",443
 IPv6,2620:1ec:a92::153/128,Optimize,1,True,Exchange,"80,443",443
-IPv6,2603:1006::/40,Allow,2,False,Exchange,"143, 587, 993, 995",
+IPv6,2603:1006::/36,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv6,2603:1016::/36,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv6,2603:1026::/36,Allow,2,False,Exchange,"143, 587, 993, 995",
 IPv6,2603:1036::/36,Allow,2,False,Exchange,"143, 587, 993, 995",

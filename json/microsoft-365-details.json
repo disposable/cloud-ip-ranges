@@ -4,10 +4,10 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "Microsoft 365 Worldwide instance endpoints ONLY. Includes Exchange, SharePoint, Skype, Common services. Does NOT include Azure service tags or general Microsoft networks.",
-  "generated_at": "2026-10-31T04:02:22.967865",
-  "source_updated_at": "2026103000",
+  "generated_at": "2026-11-30T06:11:06.743538",
+  "source_updated_at": "2026113000",
   "source": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-ip-web-service",
-  "last_update": "2026-10-31T04:02:22.967865",
+  "last_update": "2026-11-30T06:11:06.743538",
   "ipv4": [
     {
       "address": "13.107.6.152/31",
@@ -29,15 +29,6 @@
     },
     {
       "address": "13.107.128.0/22",
-      "serviceArea": "Exchange",
-      "category": "Optimize",
-      "endpointId": 1,
-      "required": true,
-      "tcpPorts": "80,443",
-      "udpPorts": "443"
-    },
-    {
-      "address": "23.103.160.0/20",
       "serviceArea": "Exchange",
       "category": "Optimize",
       "endpointId": 1,
@@ -126,14 +117,6 @@
     },
     {
       "address": "13.107.128.0/22",
-      "serviceArea": "Exchange",
-      "category": "Allow",
-      "endpointId": 2,
-      "required": false,
-      "tcpPorts": "143, 587, 993, 995"
-    },
-    {
-      "address": "23.103.160.0/20",
       "serviceArea": "Exchange",
       "category": "Allow",
       "endpointId": 2,
@@ -438,7 +421,7 @@
   ],
   "ipv6": [
     {
-      "address": "2603:1006::/40",
+      "address": "2603:1006::/36",
       "serviceArea": "Exchange",
       "category": "Optimize",
       "endpointId": 1,
@@ -582,7 +565,7 @@
       "udpPorts": "443"
     },
     {
-      "address": "2603:1006::/40",
+      "address": "2603:1006::/36",
       "serviceArea": "Exchange",
       "category": "Allow",
       "endpointId": 2,
