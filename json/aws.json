@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-30T06:10:16.756443",
-  "source_updated_at": "2026-11-30-03-37-05",
+  "generated_at": "2026-12-01T14:16:12.526941",
+  "source_updated_at": "2026-12-01-11-27-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-11-30-03-37-05",
+  "last_update": "2026-12-01-11-27-05",
   "ipv4": [
     "1.178.1.0/24",
     "1.178.10.0/24",
@@ -350,6 +350,7 @@
     "13.184.0.0/13",
     "13.184.38.0/26",
     "13.184.86.0/23",
+    "13.185.168.0/23",
     "13.192.0.0/16",
     "13.193.0.0/16",
     "13.193.210.0/23",
@@ -57377,6 +57378,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "address": "13.185.168.0/23",
+      "service": "EFS",
+      "region": "us-east-2",
+      "network_border_group": "us-east-2"
+    },
+    {
       "address": "77.112.112.0/22",
       "service": "EFS",
       "region": "us-east-2",
@@ -80662,8 +80669,8 @@
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "status": 200,
       "content_type": "application/json",
-      "etag": "\"9e8059c7f8245c751d2510d705d3faaf\"",
-      "last_modified": "Mon, 30 Nov 2026 05:27:04 GMT"
+      "etag": "\"8954eca7b075100420a65dc89e2ef562\"",
+      "last_modified": "Tue, 01 Dec 2026 13:28:06 GMT"
     }
   ]
 }
