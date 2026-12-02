@@ -4,12 +4,12 @@
   "category": "misc",
   "method": "published_list",
   "coverage_notes": "User ISP traffic from Starlink satellite internet service. These are regular user connections, not crawler or bot traffic.",
-  "generated_at": "2026-11-26T07:12:24.015001",
+  "generated_at": "2026-12-02T20:28:03.569504",
   "source_updated_at": null,
   "source": [
     "https://geoip.starlinkisp.net/feed.csv"
   ],
-  "last_update": "2026-11-26T07:12:24.015001",
+  "last_update": "2026-12-02T20:28:03.569504",
   "ipv4": [
     "103.114.116.0/25",
     "103.114.116.128/25",
@@ -5254,6 +5254,8 @@
     "9.161.191.128/25",
     "9.161.192.0/25",
     "9.161.192.128/25",
+    "9.161.193.0/25",
+    "9.161.193.128/25",
     "9.161.194.0/25",
     "9.161.194.128/25",
     "9.161.65.0/24",
@@ -13385,6 +13387,7 @@
     "2605:59ca:80a3::/48",
     "2605:59ca:80a4::/46",
     "2605:59ca:80a8::/48",
+    "2605:59ca:80a9::/48",
     "2605:59ca:8100::/40",
     "2605:59ca:8200::/40",
     "2605:59ca:8300::/40",
@@ -13732,8 +13735,8 @@
       "url": "https://geoip.starlinkisp.net/feed.csv",
       "status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "etag": "\"fc5646e18c74b642bfaa83f58502e21c\"",
-      "last_modified": "Thu, 26 Nov 2026 07:03:44 GMT"
+      "etag": "\"bb0a6320cafc23bd9a241eab28b4c8e1\"",
+      "last_modified": "Wed, 02 Dec 2026 20:05:16 GMT"
     }
   ]
 }
