@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-01T14:16:12.526941",
-  "source_updated_at": "2026-12-01-11-27-05",
+  "generated_at": "2026-12-02T20:04:12.425676",
+  "source_updated_at": "2026-12-02-13-17-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-01-11-27-05",
+  "last_update": "2026-12-02-13-17-05",
   "ipv4": [
     {
       "address": "3.4.12.4/32",
@@ -22650,12 +22650,6 @@
       "network_border_group": "us-west-2"
     },
     {
-      "address": "1.178.86.0/24",
-      "service": "AMAZON",
-      "region": "ap-southeast-3",
-      "network_border_group": "ap-southeast-3"
-    },
-    {
       "address": "1.178.172.0/23",
       "service": "AMAZON",
       "region": "GLOBAL",
@@ -27658,6 +27652,12 @@
       "service": "AMAZON",
       "region": "ap-southeast-1",
       "network_border_group": "ap-southeast-1-sggov-sin-1b"
+    },
+    {
+      "address": "103.14.4.0/23",
+      "service": "AMAZON",
+      "region": "us-east-2",
+      "network_border_group": "us-east-2"
     },
     {
       "address": "150.222.15.127/32",
@@ -49092,12 +49092,6 @@
       "network_border_group": "eu-west-1"
     },
     {
-      "address": "1.178.86.0/24",
-      "service": "EC2",
-      "region": "ap-southeast-3",
-      "network_border_group": "ap-southeast-3"
-    },
-    {
       "address": "3.2.106.0/24",
       "service": "EC2",
       "region": "us-west-2",
@@ -50710,6 +50704,12 @@
       "service": "EC2",
       "region": "ap-southeast-1",
       "network_border_group": "ap-southeast-1-sggov-sin-1b"
+    },
+    {
+      "address": "103.14.4.0/23",
+      "service": "EC2",
+      "region": "us-east-2",
+      "network_border_group": "us-east-2"
     },
     {
       "address": "198.41.100.0/24",
@@ -55530,13 +55530,31 @@
       "network_border_group": "af-south-1"
     },
     {
+      "address": "3.43.131.0/25",
+      "service": "CODEBUILD",
+      "region": "af-south-1",
+      "network_border_group": "af-south-1"
+    },
+    {
       "address": "16.162.162.96/29",
       "service": "CODEBUILD",
       "region": "ap-east-1",
       "network_border_group": "ap-east-1"
     },
     {
+      "address": "3.45.4.0/25",
+      "service": "CODEBUILD",
+      "region": "ap-east-1",
+      "network_border_group": "ap-east-1"
+    },
+    {
       "address": "13.112.191.184/29",
+      "service": "CODEBUILD",
+      "region": "ap-northeast-1",
+      "network_border_group": "ap-northeast-1"
+    },
+    {
+      "address": "3.44.158.128/25",
       "service": "CODEBUILD",
       "region": "ap-northeast-1",
       "network_border_group": "ap-northeast-1"
@@ -55560,13 +55578,31 @@
       "network_border_group": "ap-northeast-2"
     },
     {
+      "address": "3.43.10.128/25",
+      "service": "CODEBUILD",
+      "region": "ap-northeast-2",
+      "network_border_group": "ap-northeast-2"
+    },
+    {
       "address": "15.152.24.128/29",
       "service": "CODEBUILD",
       "region": "ap-northeast-3",
       "network_border_group": "ap-northeast-3"
     },
     {
+      "address": "18.96.19.0/25",
+      "service": "CODEBUILD",
+      "region": "ap-northeast-3",
+      "network_border_group": "ap-northeast-3"
+    },
+    {
       "address": "13.127.70.136/29",
+      "service": "CODEBUILD",
+      "region": "ap-south-1",
+      "network_border_group": "ap-south-1"
+    },
+    {
+      "address": "18.96.235.128/25",
       "service": "CODEBUILD",
       "region": "ap-south-1",
       "network_border_group": "ap-south-1"
@@ -55584,7 +55620,19 @@
       "network_border_group": "ap-south-2"
     },
     {
+      "address": "18.99.164.0/25",
+      "service": "CODEBUILD",
+      "region": "ap-south-2",
+      "network_border_group": "ap-south-2"
+    },
+    {
       "address": "13.213.75.224/29",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-1",
+      "network_border_group": "ap-southeast-1"
+    },
+    {
+      "address": "18.99.32.128/25",
       "service": "CODEBUILD",
       "region": "ap-southeast-1",
       "network_border_group": "ap-southeast-1"
@@ -55602,6 +55650,12 @@
       "network_border_group": "ap-southeast-2"
     },
     {
+      "address": "18.98.207.0/25",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-2",
+      "network_border_group": "ap-southeast-2"
+    },
+    {
       "address": "3.26.127.24/29",
       "service": "CODEBUILD",
       "region": "ap-southeast-2",
@@ -55614,10 +55668,28 @@
       "network_border_group": "ap-southeast-3"
     },
     {
+      "address": "18.98.101.128/25",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-3",
+      "network_border_group": "ap-southeast-3"
+    },
+    {
       "address": "16.50.248.32/28",
       "service": "CODEBUILD",
       "region": "ap-southeast-4",
       "network_border_group": "ap-southeast-4"
+    },
+    {
+      "address": "18.99.194.128/25",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-4",
+      "network_border_group": "ap-southeast-4"
+    },
+    {
+      "address": "18.97.65.128/25",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-5",
+      "network_border_group": "ap-southeast-5"
     },
     {
       "address": "56.68.33.32/28",
@@ -55632,10 +55704,28 @@
       "network_border_group": "ap-southeast-6"
     },
     {
+      "address": "5.60.33.128/25",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-6",
+      "network_border_group": "ap-southeast-6"
+    },
+    {
+      "address": "18.97.82.128/25",
+      "service": "CODEBUILD",
+      "region": "ap-southeast-7",
+      "network_border_group": "ap-southeast-7"
+    },
+    {
       "address": "43.209.155.112/28",
       "service": "CODEBUILD",
       "region": "ap-southeast-7",
       "network_border_group": "ap-southeast-7"
+    },
+    {
+      "address": "18.99.9.128/25",
+      "service": "CODEBUILD",
+      "region": "ca-central-1",
+      "network_border_group": "ca-central-1"
     },
     {
       "address": "3.98.171.224/29",
@@ -55648,6 +55738,12 @@
       "service": "CODEBUILD",
       "region": "ca-central-1",
       "network_border_group": "ca-central-1"
+    },
+    {
+      "address": "3.40.10.128/25",
+      "service": "CODEBUILD",
+      "region": "eu-central-1",
+      "network_border_group": "eu-central-1"
     },
     {
       "address": "3.68.251.232/29",
@@ -55668,6 +55764,12 @@
       "network_border_group": "eu-central-2"
     },
     {
+      "address": "18.98.226.128/25",
+      "service": "CODEBUILD",
+      "region": "eu-central-2",
+      "network_border_group": "eu-central-2"
+    },
+    {
       "address": "13.48.4.192/29",
       "service": "CODEBUILD",
       "region": "eu-north-1",
@@ -55675,6 +55777,12 @@
     },
     {
       "address": "13.51.253.80/29",
+      "service": "CODEBUILD",
+      "region": "eu-north-1",
+      "network_border_group": "eu-north-1"
+    },
+    {
+      "address": "18.99.103.128/25",
       "service": "CODEBUILD",
       "region": "eu-north-1",
       "network_border_group": "eu-north-1"
@@ -55692,13 +55800,31 @@
       "network_border_group": "eu-south-1"
     },
     {
+      "address": "18.99.212.0/25",
+      "service": "CODEBUILD",
+      "region": "eu-south-1",
+      "network_border_group": "eu-south-1"
+    },
+    {
       "address": "18.100.209.192/28",
       "service": "CODEBUILD",
       "region": "eu-south-2",
       "network_border_group": "eu-south-2"
     },
     {
+      "address": "18.96.197.0/25",
+      "service": "CODEBUILD",
+      "region": "eu-south-2",
+      "network_border_group": "eu-south-2"
+    },
+    {
       "address": "3.251.148.120/29",
+      "service": "CODEBUILD",
+      "region": "eu-west-1",
+      "network_border_group": "eu-west-1"
+    },
+    {
+      "address": "3.40.146.128/25",
       "service": "CODEBUILD",
       "region": "eu-west-1",
       "network_border_group": "eu-west-1"
@@ -55716,6 +55842,12 @@
       "network_border_group": "eu-west-2"
     },
     {
+      "address": "3.41.22.0/25",
+      "service": "CODEBUILD",
+      "region": "eu-west-2",
+      "network_border_group": "eu-west-2"
+    },
+    {
       "address": "35.176.92.32/29",
       "service": "CODEBUILD",
       "region": "eu-west-2",
@@ -55728,10 +55860,22 @@
       "network_border_group": "eu-west-3"
     },
     {
+      "address": "18.98.68.128/25",
+      "service": "CODEBUILD",
+      "region": "eu-west-3",
+      "network_border_group": "eu-west-3"
+    },
+    {
       "address": "52.47.73.72/29",
       "service": "CODEBUILD",
       "region": "eu-west-3",
       "network_border_group": "eu-west-3"
+    },
+    {
+      "address": "18.96.161.128/25",
+      "service": "CODEBUILD",
+      "region": "il-central-1",
+      "network_border_group": "il-central-1"
     },
     {
       "address": "51.16.103.16/28",
@@ -55764,6 +55908,18 @@
       "network_border_group": "sa-east-1"
     },
     {
+      "address": "3.44.196.128/25",
+      "service": "CODEBUILD",
+      "region": "sa-east-1",
+      "network_border_group": "sa-east-1"
+    },
+    {
+      "address": "3.41.224.0/25",
+      "service": "CODEBUILD",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
       "address": "34.228.4.208/28",
       "service": "CODEBUILD",
       "region": "us-east-1",
@@ -55788,6 +55944,12 @@
       "network_border_group": "us-east-2"
     },
     {
+      "address": "3.43.80.0/25",
+      "service": "CODEBUILD",
+      "region": "us-east-2",
+      "network_border_group": "us-east-2"
+    },
+    {
       "address": "52.15.247.208/29",
       "service": "CODEBUILD",
       "region": "us-east-2",
@@ -55804,6 +55966,18 @@
       "service": "CODEBUILD",
       "region": "us-west-1",
       "network_border_group": "us-west-1"
+    },
+    {
+      "address": "3.42.16.128/25",
+      "service": "CODEBUILD",
+      "region": "us-west-1",
+      "network_border_group": "us-west-1"
+    },
+    {
+      "address": "18.98.52.0/25",
+      "service": "CODEBUILD",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
     },
     {
       "address": "35.82.136.192/29",
@@ -61704,6 +61878,12 @@
       "network_border_group": "ap-northeast-1"
     },
     {
+      "address": "13.197.174.0/23",
+      "service": "EFS",
+      "region": "ap-northeast-1",
+      "network_border_group": "ap-northeast-1"
+    },
+    {
       "address": "54.116.148.128/25",
       "service": "EFS",
       "region": "ap-northeast-2",
@@ -62131,6 +62311,18 @@
     },
     {
       "address": "32.202.228.0/22",
+      "service": "EFS",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "32.202.232.0/23",
+      "service": "EFS",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "32.202.234.0/23",
       "service": "EFS",
       "region": "us-east-1",
       "network_border_group": "us-east-1"

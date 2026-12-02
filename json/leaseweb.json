@@ -4,7 +4,7 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-12-01T14:30:49.151877",
+  "generated_at": "2026-12-02T20:21:53.320217",
   "source_updated_at": null,
   "source": [
     "RADB::AS-LEASEWEB",
@@ -41,7 +41,7 @@
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396362",
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS397408"
   ],
-  "last_update": "2026-12-01T14:30:49.151877",
+  "last_update": "2026-12-02T20:21:53.320217",
   "ipv4": [
     "103.101.128.0/22",
     "103.119.218.0/24",
@@ -2218,6 +2218,7 @@
     "2a13:d100::/29",
     "2a13:d40:1::/48",
     "2a13:d40:2::/48",
+    "2a13:d46::/32",
     "2a13:d700::/29",
     "2a13:d900::/29",
     "2a13:e101:2::/48",
@@ -2239,9 +2240,9 @@
     "2a10:68c6::/32",
     "2a0f:2707::/32",
     "2a0f:cc00::/29",
-    "2a0f:3043::/32",
     "2a10:37c0::/29",
-    "2a0e:1a80:2541::/48"
+    "2a0e:1a80:2541::/48",
+    "2a0f:3043::/32"
   ],
   "source_http": [
     {
@@ -2585,16 +2586,16 @@
       "retired_at": "2026-11-28T06:33:14.975733+00:00"
     },
     {
-      "address": "2a0f:3043::/32",
-      "retired_at": "2026-11-26T07:10:26.530021+00:00"
-    },
-    {
       "address": "2a10:37c0::/29",
       "retired_at": "2026-11-24T08:42:54.411652+00:00"
     },
     {
       "address": "2a0e:1a80:2541::/48",
       "retired_at": "2026-11-24T08:42:54.411652+00:00"
+    },
+    {
+      "address": "2a0f:3043::/32",
+      "retired_at": "2026-11-26T07:10:26.530021+00:00"
     }
   ]
 }

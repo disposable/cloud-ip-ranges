@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-26T06:51:29.935073",
+  "generated_at": "2026-12-02T20:04:17.154907",
   "source_updated_at": null,
   "source": [
     "https://geofeed.constant.com/?json"
   ],
-  "last_update": "2026-11-26T06:51:29.935073",
+  "last_update": "2026-12-02T20:04:17.154907",
   "ipv4": [
     "103.43.72.0/22",
     "104.156.224.0/22",
@@ -386,6 +386,8 @@
     "64.177.0.0/21",
     "64.177.112.0/20",
     "64.177.16.0/20",
+    "64.177.224.0/20",
+    "64.177.240.0/20",
     "64.177.32.0/21",
     "64.177.40.0/21",
     "64.177.48.0/20",
@@ -1313,6 +1315,20 @@
       "region": "US-IL",
       "city": "Elk Grove Village",
       "postal_code": "60007"
+    },
+    {
+      "address": "64.177.224.0/20",
+      "alpha2code": "US",
+      "region": "US-GA",
+      "city": "Atlanta",
+      "postal_code": "30318"
+    },
+    {
+      "address": "64.177.240.0/20",
+      "alpha2code": "CL",
+      "region": "CL-RM",
+      "city": "Santiago",
+      "postal_code": "8710067"
     },
     {
       "address": "64.237.32.0/19",
