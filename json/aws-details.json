@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-03T23:45:39.694746",
-  "source_updated_at": "2026-12-03-20-37-05",
+  "generated_at": "2026-12-04T12:56:53.428448",
+  "source_updated_at": "2026-12-04-08-57-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-03-20-37-05",
+  "last_update": "2026-12-04-08-57-05",
   "ipv4": [
     {
       "address": "3.4.12.4/32",
@@ -5962,6 +5962,12 @@
       "service": "AMAZON",
       "region": "us-west-1",
       "network_border_group": "us-west-1"
+    },
+    {
+      "address": "16.21.104.0/22",
+      "service": "AMAZON",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
     },
     {
       "address": "16.195.0.0/16",
@@ -20898,6 +20904,12 @@
       "network_border_group": "us-west-1"
     },
     {
+      "address": "16.21.100.0/22",
+      "service": "AMAZON",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "23.228.198.0/24",
       "service": "AMAZON",
       "region": "GLOBAL",
@@ -28992,6 +29004,12 @@
       "network_border_group": "ap-northeast-1"
     },
     {
+      "address": "16.21.108.0/22",
+      "service": "AMAZON",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "16.59.0.0/16",
       "service": "AMAZON",
       "region": "us-east-2",
@@ -30226,6 +30244,12 @@
       "service": "AMAZON",
       "region": "eu-west-2",
       "network_border_group": "eu-west-2"
+    },
+    {
+      "address": "16.21.96.0/22",
+      "service": "AMAZON",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
     },
     {
       "address": "52.18.0.0/15",
@@ -37482,6 +37506,12 @@
       "network_border_group": "us-east-2"
     },
     {
+      "address": "16.21.104.0/22",
+      "service": "S3",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "3.5.196.0/22",
       "service": "S3",
       "region": "ap-east-2",
@@ -38364,6 +38394,12 @@
       "network_border_group": "me-south-1"
     },
     {
+      "address": "16.21.100.0/22",
+      "service": "S3",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "52.95.191.0/24",
       "service": "S3",
       "region": "eu-west-2",
@@ -38820,6 +38856,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "address": "16.21.108.0/22",
+      "service": "S3",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "52.219.152.0/22",
       "service": "S3",
       "region": "ap-northeast-1",
@@ -38878,6 +38920,12 @@
       "service": "S3",
       "region": "eu-central-1",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "address": "16.21.96.0/22",
+      "service": "S3",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
     },
     {
       "address": "52.82.164.0/22",
@@ -43168,6 +43216,12 @@
       "service": "EC2",
       "region": "us-east-1",
       "network_border_group": "us-east-1-dfw-1"
+    },
+    {
+      "address": "16.21.104.0/22",
+      "service": "EC2",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
     },
     {
       "address": "18.216.0.0/14",
@@ -48486,6 +48540,12 @@
       "network_border_group": "us-west-2"
     },
     {
+      "address": "16.21.100.0/22",
+      "service": "EC2",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "23.228.198.0/24",
       "service": "EC2",
       "region": "GLOBAL",
@@ -51168,6 +51228,12 @@
       "network_border_group": "eu-north-1"
     },
     {
+      "address": "16.21.108.0/22",
+      "service": "EC2",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "address": "16.59.0.0/16",
       "service": "EC2",
       "region": "us-east-2",
@@ -51628,6 +51694,12 @@
       "service": "EC2",
       "region": "ap-southeast-7",
       "network_border_group": "ap-southeast-7"
+    },
+    {
+      "address": "16.21.96.0/22",
+      "service": "EC2",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2"
     },
     {
       "address": "52.18.0.0/15",

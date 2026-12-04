@@ -4,13 +4,13 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-10-28T04:17:38.086307",
+  "generated_at": "2026-12-04T13:11:49.352798",
   "source_updated_at": null,
   "source": [
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS32097",
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS33387"
   ],
-  "last_update": "2026-10-28T04:17:38.086307",
+  "last_update": "2026-12-04T13:11:49.352798",
   "ipv4": [
     "107.150.32.0/19",
     "134.195.82.0/23",
@@ -82,7 +82,6 @@
     "2602:2c5:3::/48",
     "2602:f646:1::/48",
     "2602:f992:e0::/44",
-    "2602:f992:f3::/48",
     "2602:fed3:10::/48",
     "2602:fed3:1::/48",
     "2602:fed3:2::/48",
@@ -93,7 +92,8 @@
     "2602:fed3:8::/48",
     "2602:fed3:9::/48",
     "2604:4300::/32",
-    "2606:6680:27::/48"
+    "2606:6680:27::/48",
+    "2602:f992:f3::/48"
   ],
   "source_http": [
     {
@@ -109,6 +109,12 @@
       "content_type": "application/json; charset=utf-8",
       "etag": null,
       "last_modified": null
+    }
+  ],
+  "details_ipv6": [
+    {
+      "address": "2602:f992:f3::/48",
+      "retired_at": "2026-12-04T13:14:21.017027+00:00"
     }
   ]
 }

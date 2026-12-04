@@ -4,7 +4,7 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-26T06:51:30.094881",
+  "generated_at": "2026-12-04T12:56:57.219400",
   "source_updated_at": "2026-01-02T11:00:00.000000",
   "source": [
     "https://openai.com/chatgpt-user.json",
@@ -47,7 +47,6 @@
     "135.13.64.240/28",
     "135.220.73.208/28",
     "135.220.73.240/28",
-    "135.222.99.32/28",
     "135.233.181.16/28",
     "135.234.64.0/24",
     "135.237.131.208/28",
@@ -430,7 +429,8 @@
     "9.205.94.144/28",
     "9.223.181.208/28",
     "9.234.96.192/28",
-    "9.234.97.96/28"
+    "9.234.97.96/28",
+    "135.222.99.32/28"
   ],
   "ipv6": [],
   "details_ipv4": [
@@ -586,11 +586,6 @@
     },
     {
       "address": "135.220.73.240/28",
-      "service": null,
-      "scope": null
-    },
-    {
-      "address": "135.222.99.32/28",
       "service": null,
       "scope": null
     },
@@ -2485,11 +2480,6 @@
       "scope": null
     },
     {
-      "address": "4.227.36.0/25",
-      "service": null,
-      "scope": null
-    },
-    {
       "address": "40.67.175.0/25",
       "service": null,
       "scope": null
@@ -2501,16 +2491,6 @@
     },
     {
       "address": "51.8.102.0/24",
-      "service": null,
-      "scope": null
-    },
-    {
-      "address": "74.7.175.128/25",
-      "service": null,
-      "scope": null
-    },
-    {
-      "address": "74.7.228.0/25",
       "service": null,
       "scope": null
     },
@@ -2530,16 +2510,6 @@
       "scope": null
     },
     {
-      "address": "74.7.230.0/25",
-      "service": null,
-      "scope": null
-    },
-    {
-      "address": "74.7.241.128/25",
-      "service": null,
-      "scope": null
-    },
-    {
       "address": "74.7.242.128/25",
       "service": null,
       "scope": null
@@ -2550,9 +2520,8 @@
       "scope": null
     },
     {
-      "address": "74.7.244.0/25",
-      "service": null,
-      "scope": null
+      "address": "135.222.99.32/28",
+      "retired_at": "2026-12-04T13:14:21.017027+00:00"
     }
   ],
   "details_ipv6": [],
@@ -2561,8 +2530,8 @@
       "url": "https://openai.com/chatgpt-user.json",
       "status": 200,
       "content_type": "application/octet-stream",
-      "etag": "0x8DF4AC45B8F549F",
-      "last_modified": "Wed, 25 Nov 2026 07:18:52 GMT"
+      "etag": "0x8DF51AAFCE96A69",
+      "last_modified": "Fri, 04 Dec 2026 02:04:53 GMT"
     },
     {
       "url": "https://openai.com/gptbot.json",

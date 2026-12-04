@@ -1,7 +1,7 @@
 # provider: China Telecom
 # category: cloud
 # source: https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS4816, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS4835, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS23650, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS23724, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS38283, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58466, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58519, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58540, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58541, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58543, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58563, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS58772, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59223, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS133774, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS133776, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134238, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134420, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134756, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134760, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134761, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134763, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134764, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134765, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134766, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134768, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134769, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134770, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134771, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS135089, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136188, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136190, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136191, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136192, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136195, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137690, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137693, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137697, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137698, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137702, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS138950, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS138982, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS139201, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS139203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS139220, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS139887, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS140527, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS141679, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS141998, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS142608, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS146966, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS148981, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS149837, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS150145
-# last_update: 2026-12-03T23:59:28.221938
+# last_update: 2026-12-04T13:13:01.104945
 
 1.203.115.0/24
 1.203.124.0/22
@@ -325,6 +325,7 @@
 106.120.160.0/24
 106.120.172.0/24
 106.122.248.0/21
+106.122.255.0/24
 106.126.0.0/20
 106.13.244.0/23
 106.13.246.0/23
@@ -697,6 +698,7 @@
 114.230.172.0/22
 114.230.196.0/22
 114.230.204.0/22
+114.230.204.0/24
 114.230.212.0/22
 114.230.22.0/24
 114.230.220.0/22
@@ -1222,6 +1224,8 @@
 117.89.89.0/24
 117.91.16.0/21
 117.91.176.0/20
+117.91.184.0/24
+117.91.185.0/24
 117.91.192.0/24
 117.91.193.0/24
 117.91.194.0/24
@@ -1710,6 +1714,11 @@
 120.37.140.0/24
 120.37.141.0/24
 120.39.192.0/19
+120.39.198.0/24
+120.39.202.0/24
+120.39.203.0/24
+120.39.204.0/24
+120.39.205.0/24
 120.39.216.0/24
 120.39.243.0/24
 120.39.244.0/24
@@ -1978,6 +1987,7 @@
 122.247.170.0/23
 122.247.172.0/23
 122.247.174.0/23
+122.247.176.0/20
 122.247.200.0/21
 122.247.208.0/21
 122.247.216.0/21
@@ -2257,11 +2267,14 @@
 125.77.128.0/19
 125.77.16.0/20
 125.77.160.0/20
+125.77.17.0/24
 125.77.176.0/23
 125.77.178.0/23
+125.77.18.0/24
 125.77.180.0/22
 125.77.184.0/22
 125.77.188.0/24
+125.77.19.0/24
 125.78.88.0/23
 125.88.108.0/24
 125.88.109.0/24
@@ -3779,6 +3792,11 @@
 220.162.246.0/24
 220.162.247.0/24
 220.162.248.0/21
+220.162.248.0/24
+220.162.249.0/24
+220.162.250.0/24
+220.162.251.0/24
+220.162.253.0/24
 220.163.254.0/24
 220.165.0.0/24
 220.165.1.0/24
@@ -4070,7 +4088,23 @@
 222.77.190.0/24
 222.77.191.0/24
 222.77.96.0/24
+222.79.100.0/24
+222.79.101.0/24
+222.79.102.0/24
+222.79.107.0/24
+222.79.109.0/24
+222.79.114.0/24
+222.79.115.0/24
+222.79.124.0/24
 222.79.64.0/18
+222.79.92.0/24
+222.79.93.0/24
+222.79.94.0/24
+222.79.95.0/24
+222.79.96.0/24
+222.79.97.0/24
+222.79.98.0/24
+222.79.99.0/24
 222.83.248.0/24
 222.84.156.0/22
 222.84.248.0/24
@@ -4549,6 +4583,8 @@
 49.71.38.0/24
 49.71.39.0/24
 49.71.72.0/21
+49.71.76.0/24
+49.71.77.0/24
 49.71.79.0/24
 49.71.96.0/22
 49.71.96.0/24
@@ -4959,7 +4995,16 @@
 59.57.12.0/23
 59.57.15.0/24
 59.59.172.0/22
+59.59.173.0/24
+59.59.174.0/24
+59.59.175.0/24
 59.59.176.0/21
+59.59.177.0/24
+59.59.178.0/24
+59.59.179.0/24
+59.59.181.0/24
+59.59.182.0/24
+59.59.183.0/24
 59.60.21.0/24
 59.60.28.0/24
 59.60.30.0/24
@@ -5099,6 +5144,7 @@
 61.147.110.0/24
 61.147.111.0/24
 61.147.112.0/23
+61.147.112.0/24
 61.147.114.0/24
 61.147.115.0/24
 61.147.116.0/22
@@ -5770,6 +5816,7 @@
 240e:978:6000::/40
 240e:978:7000::/40
 240e:978:900::/40
+240e:978:913::/48
 240e:978::/40
 240e:978:d00::/40
 240e:978:f00::/40
@@ -6085,10 +6132,7 @@
 240e:ff:d780::/41
 240e:ff:e000::/36
 240e:ff:f000::/36
-43.231.101.0/24
-103.212.50.0/24
 43.231.108.0/22
-120.133.66.0/24
 42.123.107.0/24
 42.123.108.0/24
 43.231.102.0/24
@@ -6098,10 +6142,12 @@
 43.231.98.0/24
 59.151.51.0/24
 43.231.104.0/22
-240e:982:da0f::/48
+43.231.101.0/24
+103.212.50.0/24
 240e:982:d936::/48
 240e:982:da4c::/48
 240e:982:d9d7::/48
+240e:982:da0f::/48
 240e:982:dbab::/48
 240e:982:da99::/48
 240e:982:db0e::/48
