@@ -1,7 +1,7 @@
 # provider: Leaseweb
 # category: cloud
 # source: RADB::AS-LEASEWEB, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS7203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS15003, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS16265, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS18875, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS19148, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS22476, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS25847, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS26516, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS27411, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS28203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS28753, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS30633, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS32613, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46095, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46269, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46861, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS55271, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59253, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60626, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60781, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS133752, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134351, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136988, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS205544, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS393595, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS393886, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS394380, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS395467, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS395954, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396190, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396362, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS397408
-# last_update: 2026-12-02T20:21:53.320217
+# last_update: 2026-12-03T23:57:36.813799
 
 103.101.128.0/22
 103.119.218.0/24
@@ -2019,7 +2019,6 @@
 2a0f:68c0::/29
 2a0f:7d02:1::/48
 2a0f:7d06:33::/48
-2a0f:7d06:66::/48
 2a0f:8680::/29
 2a0f:a940::/29
 2a0f:d200::/29
@@ -2030,8 +2029,6 @@
 2a0f:e0c0::/29
 2a0f:e1c1:11::/48
 2a0f:e1c6::/32
-2a0f:e1c7:1::/48
-2a0f:e1c7:22::/48
 2a0f:e1c7:23::/48
 2a0f:e1c7:2::/48
 2a0f:e1c7:33::/48
@@ -2134,6 +2131,7 @@
 2a12:f300::/29
 2a12:fd00::/36
 2a13:1380::/29
+2a13:1480::/29
 2a13:18c0:1::/48
 2a13:18c6:66::/48
 2a13:18c6:a::/48
@@ -2149,7 +2147,6 @@
 2a13:7900::/29
 2a13:7d80::/29
 2a13:8200::/29
-2a13:8c82:3::/48
 2a13:8c86:33::/48
 2a13:8c86:44::/48
 2a13:8c86:55::/48
@@ -2163,9 +2160,6 @@
 2a13:d46::/32
 2a13:d700::/29
 2a13:d900::/29
-2a13:e101:2::/48
-2a13:e102:3::/48
-2a13:e107:22::/48
 2a13:e107:44::/48
 2a13:e107:a::/48
 2a13:f900::/29
@@ -2199,6 +2193,13 @@
 2a10:68c6::/32
 2a0f:2707::/32
 2a0f:cc00::/29
+2a0f:3043::/32
+2a0f:e1c7:1::/48
+2a13:e101:2::/48
+2a13:8c82:3::/48
+2a13:e102:3::/48
+2a13:e107:22::/48
+2a0f:e1c7:22::/48
+2a0f:7d06:66::/48
 2a10:37c0::/29
 2a0e:1a80:2541::/48
-2a0f:3043::/32

@@ -4,13 +4,13 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-01T14:16:15.714082",
+  "generated_at": "2026-12-03T23:45:43.520932",
   "source_updated_at": null,
   "source": [
     "https://bunnycdn.com/api/system/edgeserverlist/plain",
     "https://bunnycdn.com/api/system/edgeserverlist/IPv6/plain"
   ],
-  "last_update": "2026-12-01T14:16:15.714082",
+  "last_update": "2026-12-03T23:45:43.520932",
   "ipv4": [
     "102.219.126.20/32",
     "102.67.138.155/32",
@@ -42,7 +42,6 @@
     "103.60.15.165/32",
     "103.60.15.166/32",
     "103.60.15.167/32",
-    "103.60.15.168/32",
     "103.60.15.169/32",
     "103.60.15.170/32",
     "103.60.15.171/32",
@@ -620,7 +619,8 @@
     "94.46.27.186/32",
     "156.59.66.182/32",
     "185.180.12.68/32",
-    "158.51.123.205/32"
+    "158.51.123.205/32",
+    "103.60.15.168/32"
   ],
   "ipv6": [
     "2001:19f0:c000:c8cd:5400:5ff:fe7a:fb7/128",
@@ -980,14 +980,14 @@
       "url": "https://bunnycdn.com/api/system/edgeserverlist/plain",
       "status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "etag": "W/\"31846c9c-a64e-4c15-ae45-d95f65b213d1\"",
+      "etag": "W/\"799e773c-db90-41f3-bd14-7bec49f14015\"",
       "last_modified": null
     },
     {
       "url": "https://bunnycdn.com/api/system/edgeserverlist/IPv6/plain",
       "status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "etag": "W/\"32bf4a44-3dce-4e5a-9e4a-da11faca62c0\"",
+      "etag": "W/\"da69532b-509f-459b-ac27-ddb1ccb00895\"",
       "last_modified": null
     }
   ],
@@ -1003,6 +1003,10 @@
     {
       "address": "158.51.123.205/32",
       "retired_at": "2026-11-25T07:17:06.934757+00:00"
+    },
+    {
+      "address": "103.60.15.168/32",
+      "retired_at": "2026-12-04T00:00:58.447415+00:00"
     }
   ],
   "details_ipv6": [
