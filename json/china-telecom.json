@@ -4,7 +4,7 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-12-04T13:13:01.104945",
+  "generated_at": "2026-12-05T06:17:35.353669",
   "source_updated_at": null,
   "source": [
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS4816",
@@ -61,7 +61,7 @@
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS149837",
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS150145"
   ],
-  "last_update": "2026-12-04T13:13:01.104945",
+  "last_update": "2026-12-05T06:17:35.353669",
   "ipv4": [
     "1.203.115.0/24",
     "1.203.124.0/22",
@@ -1759,6 +1759,7 @@
     "120.133.48.0/20",
     "120.133.51.0/24",
     "120.133.64.0/20",
+    "120.133.64.0/24",
     "120.133.75.0/24",
     "120.133.80.0/20",
     "120.134.0.0/15",
@@ -6208,8 +6209,8 @@
     "240e:982:d936::/48",
     "240e:982:da4c::/48",
     "240e:982:d9d7::/48",
-    "240e:982:da0f::/48",
     "240e:982:dbab::/48",
+    "240e:982:da0f::/48",
     "240e:982:da99::/48",
     "240e:982:db0e::/48"
   ],
@@ -6650,12 +6651,12 @@
       "retired_at": "2026-11-28T06:33:14.975733+00:00"
     },
     {
-      "address": "240e:982:da0f::/48",
-      "retired_at": "2026-12-04T00:00:58.447415+00:00"
-    },
-    {
       "address": "240e:982:dbab::/48",
       "retired_at": "2026-11-11T04:57:10.456300+00:00"
+    },
+    {
+      "address": "240e:982:da0f::/48",
+      "retired_at": "2026-12-04T00:00:58.447415+00:00"
     },
     {
       "address": "240e:982:da99::/48",

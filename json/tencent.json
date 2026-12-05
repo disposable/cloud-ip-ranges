@@ -4,7 +4,7 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-12-03T23:46:56.513956",
+  "generated_at": "2026-12-05T06:01:55.343092",
   "source_updated_at": null,
   "source": [
     "RADB::AS132203:AS-TENCENT",
@@ -16,7 +16,7 @@
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134103",
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS139341"
   ],
-  "last_update": "2026-12-03T23:46:56.513956",
+  "last_update": "2026-12-05T06:01:55.343092",
   "ipv4": [
     "1.116.0.0/15",
     "1.116.0.0/18",
@@ -1930,7 +1930,6 @@
     "140.143.48.0/20",
     "140.143.64.0/20",
     "140.143.80.0/23",
-    "140.143.82.0/23",
     "142.86.0.0/18",
     "142.86.128.0/18",
     "142.86.128.0/19",
@@ -4480,6 +4479,7 @@
     "94.191.64.0/20",
     "94.191.80.0/20",
     "94.191.96.0/20",
+    "140.143.82.0/23",
     "150.109.190.0/23",
     "43.157.177.0/24",
     "43.175.174.0/23",
@@ -4850,6 +4850,10 @@
     }
   ],
   "details_ipv4": [
+    {
+      "address": "140.143.82.0/23",
+      "retired_at": "2026-12-05T06:18:58.563131+00:00"
+    },
     {
       "address": "150.109.190.0/23",
       "retired_at": "2026-11-10T06:17:58.574184+00:00"

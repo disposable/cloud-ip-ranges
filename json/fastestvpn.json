@@ -4,21 +4,20 @@
   "category": "proxy",
   "method": "published_list",
   "coverage_notes": "VPN server exit IPs via gluetun-servers mirror",
-  "generated_at": "2026-11-06T05:20:37.554166",
+  "generated_at": "2026-12-05T06:18:38.928391",
   "source_updated_at": null,
   "source": [
     "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/fastestvpn.json"
   ],
-  "last_update": "2026-11-06T05:20:37.554166",
+  "last_update": "2026-12-05T06:18:38.928391",
   "ipv4": [
     "103.249.31.36/32",
     "103.75.116.141/32",
     "103.75.116.27/32",
-    "107.175.82.198/32",
+    "107.175.82.212/32",
+    "108.181.132.105/32",
     "109.104.154.56/32",
     "129.232.176.170/32",
-    "140.174.186.98/32",
-    "140.174.186.99/32",
     "146.70.130.218/32",
     "146.70.136.11/32",
     "146.70.139.154/32",
@@ -75,7 +74,10 @@
     "91.226.58.5/32",
     "92.118.205.141/32",
     "93.118.41.92/32",
-    "95.174.64.123/32"
+    "95.174.64.123/32",
+    "140.174.186.99/32",
+    "140.174.186.98/32",
+    "107.175.82.198/32"
   ],
   "ipv6": [],
   "source_http": [
@@ -83,8 +85,22 @@
       "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/fastestvpn.json",
       "status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "etag": "W/\"a0bc7750d1e7650fafb97c0c776f8f55793bff60958f19618c76f0ceeb4a87d1\"",
+      "etag": "W/\"444a9e43db0c70821927944981a098559596e39805984a01555cc268f7fc049f\"",
       "last_modified": null
+    }
+  ],
+  "details_ipv4": [
+    {
+      "address": "140.174.186.99/32",
+      "retired_at": "2026-12-05T06:18:58.563131+00:00"
+    },
+    {
+      "address": "140.174.186.98/32",
+      "retired_at": "2026-12-05T06:18:58.563131+00:00"
+    },
+    {
+      "address": "107.175.82.198/32",
+      "retired_at": "2026-12-05T06:18:58.563131+00:00"
     }
   ]
 }
