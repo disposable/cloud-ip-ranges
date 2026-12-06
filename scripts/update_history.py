@@ -24,10 +24,6 @@ from pathlib import Path
 import duckdb
 
 RETIREMENT_WEEKS = 4
-# DuckDB 2 migration phase 1: keep newly created history files readable by
-# DuckDB 1.5 while all writers are being upgraded. Existing files keep the
-# storage version they were created with regardless of this setting.
-DUCKDB_STORAGE_COMPATIBILITY_VERSION = "v1.5.6"
 
 
 def _write_text_atomic(path: Path, content: str) -> None:
@@ -86,7 +82,7 @@ def count_ipv6_64_subnets(cidr_list: list[str]) -> int:
 
 
 def open_db(db_path: Path) -> duckdb.DuckDBPyConnection:
-    conn = duckdb.connect(str(db_path), config={"storage_compatibility_version": DUCKDB_STORAGE_COMPATIBILITY_VERSION})
+    conn = duckdb.connect(str(db_path))
     conn.execute("""
         CREATE TABLE IF NOT EXISTS cidr_history (
             provider_id  VARCHAR NOT NULL,
