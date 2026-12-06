@@ -11,11 +11,11 @@ which shows their assigned IP ranges.
 | Metric | Value |
 |--------|------:|
 | Providers tracked | **372** (370 cloud + 2 misc) |
-| Active IPv4 addresses | **439,718,415** (330,082 subnets) |
-| Active IPv6 /64 subnets | **66,351,631,599,668** (391,913 ranges) |
-| Retired IPv4 (≤ 4 weeks) | 6,073,325 addresses (12,854 subnets) |
-| Retired IPv6 (≤ 4 weeks) | 1,257,071,576,021 /64s (2,095 ranges) |
-| Last crawled | 2026-12-05 06:21 UTC |
+| Active IPv4 addresses | **439,729,942** (330,115 subnets) |
+| Active IPv6 /64 subnets | **66,381,696,436,276** (391,892 ranges) |
+| Retired IPv4 (≤ 4 weeks) | 6,051,472 addresses (12,732 subnets) |
+| Retired IPv6 (≤ 4 weeks) | 1,260,831,769,557 /64s (2,122 ranges) |
+| Last crawled | 2026-12-06 06:05 UTC |
 <!-- STATS_END -->
 
 ## Data sources
