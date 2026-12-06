@@ -175,3 +175,21 @@ def test_new_history_db_uses_duckdb1_compatible_storage_during_transition(tmp_pa
     tags = conn.execute("SELECT tags FROM duckdb_databases() WHERE database_name = 'history'").fetchone()[0]
     conn.close()
     assert tags["storage_version"] == "v1.5.0+"
+
+
+def test_existing_duckdb1_history_db_keeps_storage_version_when_written(tmp_path: Path) -> None:
+    """Production compatibility: an old v1.0 history file stays old but writable."""
+    db_path = tmp_path / "history.duckdb"
+    conn = duckdb.connect(str(db_path), config={"storage_compatibility_version": "v1.0.0"})
+    conn.execute("CREATE TABLE seed (value INTEGER)")
+    conn.execute("INSERT INTO seed VALUES (1)")
+    conn.close()
+
+    conn = update_history.open_db(db_path)
+    conn.execute("INSERT INTO seed VALUES (2)")
+    values = conn.execute("SELECT value FROM seed ORDER BY value").fetchall()
+    tags = conn.execute("SELECT tags FROM duckdb_databases() WHERE database_name = 'history'").fetchone()[0]
+    conn.close()
+
+    assert values == [(1,), (2,)]
+    assert tags["storage_version"] == "v1.0.0+"
