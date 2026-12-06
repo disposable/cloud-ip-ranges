@@ -167,3 +167,11 @@ def test_patch_writes_leave_no_temp_files(tmp_path: Path, monkeypatch: pytest.Mo
     _run(tmp_path, monkeypatch)  # patches files (retirement injection)
 
     assert not list(tmp_path.rglob("*.tmp"))
+
+
+def test_new_history_db_uses_duckdb1_compatible_storage_during_transition(tmp_path: Path) -> None:
+    """Phase-1 migration safety: fresh DBs remain readable by DuckDB 1.5."""
+    conn = update_history.open_db(tmp_path / "history.duckdb")
+    tags = conn.execute("SELECT tags FROM duckdb_databases() WHERE database_name = 'history'").fetchone()[0]
+    conn.close()
+    assert tags["storage_version"] == "v1.5.0+"
