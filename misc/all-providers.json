@@ -1,6 +1,6 @@
 {
   "provider": "All Providers",
-  "generated_at": "2026-12-06T06:07:10.327811",
+  "generated_at": "2026-12-07T06:41:46.670632",
   "provider_count": 2,
   "providers": [
     {
@@ -11,7 +11,7 @@
       "source": [
         "https://api.cloudflare.com/local-ip-ranges.csv"
       ],
-      "last_update": "2026-12-06T06:07:01.880425",
+      "last_update": "2026-12-07T06:41:35.734521",
       "ipv4_count": 65914,
       "ipv6_count": 86439
     },
@@ -23,7 +23,7 @@
       "source": [
         "https://geoip.starlinkisp.net/feed.csv"
       ],
-      "last_update": "2026-12-06T06:07:09.788871",
+      "last_update": "2026-12-07T06:41:45.970776",
       "ipv4_count": 5915,
       "ipv6_count": 7803
     }
@@ -132025,7 +132025,10 @@
     "172.70.202.0/24": [
       "cloudflare-warp"
     ],
-    "104.30.183.114/32": [
+    "104.30.182.225/32": [
+      "cloudflare-warp"
+    ],
+    "104.30.182.224/32": [
       "cloudflare-warp"
     ],
     "104.30.183.112/32": [
@@ -132037,10 +132040,7 @@
     "104.30.183.115/32": [
       "cloudflare-warp"
     ],
-    "104.30.182.224/32": [
-      "cloudflare-warp"
-    ],
-    "104.30.182.225/32": [
+    "104.30.183.114/32": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1993::/64": [
@@ -132091,22 +132091,22 @@
     "2400:cb00:440::/48": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c79::/64": [
+    "2a09:bac0:1000:1bea::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c78::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1c7a::/64": [
+    "2a09:bac0:1000:1be9::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1c77::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1bea::/64": [
+    "2a09:bac0:1000:1c79::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1be9::/64": [
+    "2a09:bac0:1000:1c7a::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1c78::/64": [
       "cloudflare-warp"
     ],
     "9.246.174.0/24": [
