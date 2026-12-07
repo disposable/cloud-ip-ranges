@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-06T05:49:21.381597",
-  "source_updated_at": "2026-12-06-03-47-05",
+  "generated_at": "2026-12-07T06:13:25.700257",
+  "source_updated_at": "2026-12-07-03-07-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-06-03-47-05",
+  "last_update": "2026-12-07-03-07-05",
   "ipv4": [
     {
       "address": "3.4.12.4/32",
@@ -72326,6 +72326,12 @@
       "network_border_group": "ap-southeast-4"
     },
     {
+      "address": "2600:f0fb:c009::/48",
+      "service": "AMAZON",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1-mia-2"
+    },
+    {
       "address": "2602:f7db::/44",
       "service": "AMAZON",
       "region": "us-east-1",
@@ -95994,6 +96000,12 @@
       "service": "EC2",
       "region": "ap-southeast-4",
       "network_border_group": "ap-southeast-4"
+    },
+    {
+      "address": "2600:f0fb:c009::/48",
+      "service": "EC2",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1-mia-2"
     },
     {
       "address": "2602:f7db::/44",
