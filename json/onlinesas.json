@@ -4,13 +4,14 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-10-16T03:10:37.592824",
+  "generated_at": "2026-12-08T09:56:23.578472",
   "source_updated_at": null,
   "source": [
     "RADB::AS-ONLINESAS",
-    "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS12876"
+    "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS12876",
+    "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS218012"
   ],
-  "last_update": "2026-10-16T03:10:37.592824",
+  "last_update": "2026-12-08T09:56:23.578472",
   "ipv4": [
     "151.115.0.0/17",
     "151.115.128.0/19",
@@ -20,6 +21,7 @@
     "151.115.224.0/19",
     "163.172.0.0/16",
     "163.172.208.0/20",
+    "164.1.12.0/23",
     "195.154.0.0/16",
     "212.129.0.0/18",
     "212.47.224.0/19",
@@ -43,11 +45,19 @@
     "2001:bc8:5000::/38",
     "2001:bc8:6800::/38",
     "2001:bc8::/32",
-    "2001:bc8:e401::/48"
+    "2001:bc8:e401::/48",
+    "2a13:e601::/48"
   ],
   "source_http": [
     {
       "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS12876",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS218012",
       "status": 200,
       "content_type": "application/json; charset=utf-8",
       "etag": null,

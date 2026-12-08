@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-07T06:13:25.700257",
-  "source_updated_at": "2026-12-07-03-07-05",
+  "generated_at": "2026-12-08T09:49:43.535746",
+  "source_updated_at": "2026-12-08-07-27-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-07-03-07-05",
+  "last_update": "2026-12-08-07-27-05",
   "ipv4": [
     "1.178.1.0/24",
     "1.178.10.0/24",
@@ -2616,6 +2616,7 @@
     "16.171.80.0/22",
     "16.174.0.0/16",
     "16.174.136.0/22",
+    "16.174.214.0/23",
     "16.174.54.0/23",
     "16.174.56.0/22",
     "16.174.90.128/25",
@@ -2660,10 +2661,6 @@
     "16.208.142.0/23",
     "16.208.44.0/22",
     "16.209.0.0/16",
-    "16.21.100.0/22",
-    "16.21.104.0/22",
-    "16.21.108.0/22",
-    "16.21.96.0/22",
     "16.214.0.0/22",
     "16.214.16.0/22",
     "16.214.20.0/22",
@@ -4506,6 +4503,7 @@
     "32.202.228.0/22",
     "32.202.232.0/23",
     "32.202.234.0/23",
+    "32.202.236.0/23",
     "32.232.0.0/16",
     "32.236.0.0/15",
     "32.236.146.128/25",
@@ -4912,6 +4910,8 @@
     "40.163.3.0/24",
     "40.163.4.0/24",
     "40.163.5.0/24",
+    "40.163.6.0/24",
+    "40.163.7.0/24",
     "40.164.0.0/16",
     "40.164.2.0/23",
     "40.164.4.0/22",
@@ -5310,7 +5310,7 @@
     "51.0.142.0/23",
     "51.0.16.0/21",
     "51.0.24.0/22",
-    "51.0.248.0/24",
+    "51.0.248.0/31",
     "51.0.249.0/24",
     "51.0.250.0/31",
     "51.0.250.2/31",
@@ -7253,6 +7253,7 @@
     "64.113.200.0/21",
     "64.113.223.0/24",
     "64.187.128.0/20",
+    "64.190.112.0/24",
     "64.23.0.0/18",
     "64.232.0.0/16",
     "64.252.100.0/24",
@@ -8023,16 +8024,21 @@
     "99.87.4.0/22",
     "99.87.8.0/21",
     "72.150.0.0/23",
-    "72.150.16.0/23",
     "72.150.8.0/23",
     "72.150.10.0/23",
+    "51.0.248.0/24",
     "72.150.4.0/23",
     "72.150.14.0/23",
-    "72.150.2.0/23",
+    "72.150.16.0/23",
     "72.150.6.0/23",
     "72.150.12.0/23",
     "72.150.18.0/23",
-    "72.150.21.0/24"
+    "16.21.96.0/22",
+    "72.150.21.0/24",
+    "16.21.100.0/22",
+    "16.21.108.0/22",
+    "16.21.104.0/22",
+    "72.150.2.0/23"
   ],
   "ipv6": [
     "2001:3fc0:800::/40",
@@ -10456,6 +10462,9 @@
     "2600:f0fb:c007::/48",
     "2600:f0fb:c008::/48",
     "2600:f0fb:c009::/48",
+    "2600:f0fb:c00a::/48",
+    "2600:f0fb:c00b::/48",
+    "2600:f0fb:c00c::/48",
     "2600:f0fb:c0ff::/56",
     "2600:f0fb:c800::/48",
     "2600:f0fb:c801::/48",
@@ -10960,6 +10969,7 @@
     "2620:107:4000:8900::/56",
     "2620:107:4000:8a00::/56",
     "2620:107:4000:8b00::/56",
+    "2620:107:4000:8c00::/56",
     "2620:107:4000:9000::/63",
     "2620:107:4000:9002::/64",
     "2620:107:4000:9003::/64",
@@ -11575,9 +11585,9 @@
     "2a05:d07f:e000::/40",
     "2a05:d07f:f000::/40",
     "2600:f0f1:18::/46",
-    "2001:3fc6:3c::/47",
     "2600:f0f0:c14e::/48",
-    "2606:f40:8800::/40",
+    "2001:3fc6:3c::/47",
+    "2600:f0f0:4318::/46",
     "2600:f0f0:4324::/46",
     "2600:f0f0:4300::/46",
     "2600:f0f0:4310::/46",
@@ -11586,8 +11596,7 @@
     "2600:f0f0:431c::/46",
     "2600:f0f0:4304::/46",
     "2600:f0f0:4314::/46",
-    "2600:f0f0:4320::/46",
-    "2600:f0f0:4318::/46"
+    "2600:f0f0:4320::/46"
   ],
   "details_ipv4": [
     {
@@ -12963,6 +12972,12 @@
       "service": "GLOBALACCELERATOR",
       "region": "eu-west-3",
       "network_border_group": "eu-west-3"
+    },
+    {
+      "address": "40.163.7.0/24",
+      "service": "EC2",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
     },
     {
       "address": "52.93.19.0/24",
@@ -15099,6 +15114,12 @@
       "service": "EC2",
       "region": "eu-central-1",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "address": "51.0.248.0/31",
+      "service": "AMAZON",
+      "region": "eusc-de-east-1",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "address": "52.94.199.0/24",
@@ -17547,12 +17568,6 @@
       "service": "AMAZON",
       "region": "us-west-1",
       "network_border_group": "us-west-1"
-    },
-    {
-      "address": "16.21.104.0/22",
-      "service": "EC2",
-      "region": "us-west-2",
-      "network_border_group": "us-west-2"
     },
     {
       "address": "16.195.0.0/16",
@@ -23367,12 +23382,6 @@
       "service": "EC2",
       "region": "ap-southeast-1",
       "network_border_group": "ap-southeast-1"
-    },
-    {
-      "address": "51.0.248.0/24",
-      "service": "EC2",
-      "region": "eusc-de-east-1",
-      "network_border_group": "eusc-de-east-1"
     },
     {
       "address": "52.93.90.165/32",
@@ -31565,6 +31574,12 @@
       "network_border_group": "eu-south-2"
     },
     {
+      "address": "40.163.6.0/24",
+      "service": "EC2",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1-mia-2"
+    },
+    {
       "address": "46.137.128.0/18",
       "service": "EC2",
       "region": "eu-west-1",
@@ -32493,12 +32508,6 @@
       "service": "AMAZON",
       "region": "us-west-1",
       "network_border_group": "us-west-1"
-    },
-    {
-      "address": "16.21.100.0/22",
-      "service": "EC2",
-      "region": "us-west-2",
-      "network_border_group": "us-west-2"
     },
     {
       "address": "23.228.198.0/24",
@@ -36246,6 +36255,12 @@
     },
     {
       "address": "54.160.0.0/13",
+      "service": "EC2",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "64.190.112.0/24",
       "service": "EC2",
       "region": "us-east-1",
       "network_border_group": "us-east-1"
@@ -40607,12 +40622,6 @@
       "network_border_group": "ap-northeast-1"
     },
     {
-      "address": "16.21.108.0/22",
-      "service": "EC2",
-      "region": "us-west-2",
-      "network_border_group": "us-west-2"
-    },
-    {
       "address": "16.59.0.0/16",
       "service": "EC2",
       "region": "us-east-2",
@@ -41847,12 +41856,6 @@
       "service": "AMAZON",
       "region": "eu-west-2",
       "network_border_group": "eu-west-2"
-    },
-    {
-      "address": "16.21.96.0/22",
-      "service": "EC2",
-      "region": "us-west-2",
-      "network_border_group": "us-west-2"
     },
     {
       "address": "52.18.0.0/15",
@@ -46163,6 +46166,12 @@
       "network_border_group": "ca-central-1"
     },
     {
+      "address": "16.174.214.0/23",
+      "service": "AMAZON",
+      "region": "ca-west-1",
+      "network_border_group": "ca-west-1"
+    },
+    {
       "address": "16.174.54.0/23",
       "service": "AMAZON",
       "region": "ca-west-1",
@@ -47664,6 +47673,12 @@
     },
     {
       "address": "32.201.88.0/23",
+      "service": "AMAZON",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "32.202.236.0/23",
       "service": "AMAZON",
       "region": "us-east-1",
       "network_border_group": "us-east-1"
@@ -59661,16 +59676,16 @@
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
-      "address": "72.150.16.0/23",
-      "retired_at": "2026-11-14T05:18:16.034176+00:00"
-    },
-    {
       "address": "72.150.8.0/23",
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
       "address": "72.150.10.0/23",
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
+    },
+    {
+      "address": "51.0.248.0/24",
+      "retired_at": "2026-12-08T10:07:16.132777+00:00"
     },
     {
       "address": "72.150.4.0/23",
@@ -59681,7 +59696,7 @@
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
-      "address": "72.150.2.0/23",
+      "address": "72.150.16.0/23",
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
@@ -59697,8 +59712,28 @@
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
+      "address": "16.21.96.0/22",
+      "retired_at": "2026-12-08T10:07:16.132777+00:00"
+    },
+    {
       "address": "72.150.21.0/24",
       "retired_at": "2026-11-19T06:13:37.873152+00:00"
+    },
+    {
+      "address": "16.21.100.0/22",
+      "retired_at": "2026-12-08T10:07:16.132777+00:00"
+    },
+    {
+      "address": "16.21.108.0/22",
+      "retired_at": "2026-12-08T10:07:16.132777+00:00"
+    },
+    {
+      "address": "16.21.104.0/22",
+      "retired_at": "2026-12-08T10:07:16.132777+00:00"
+    },
+    {
+      "address": "72.150.2.0/23",
+      "retired_at": "2026-11-14T05:18:16.034176+00:00"
     }
   ],
   "details_ipv6": [
@@ -62029,6 +62064,12 @@
       "service": "EC2",
       "region": "us-west-2",
       "network_border_group": "us-west-2"
+    },
+    {
+      "address": "2600:f0fb:c00a::/48",
+      "service": "EC2",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "address": "2606:7b40:10ff:80::/59",
@@ -64381,6 +64422,12 @@
       "service": "AMAZON_CONNECT",
       "region": "us-east-1",
       "network_border_group": "us-east-1"
+    },
+    {
+      "address": "2600:f0fb:c00c::/48",
+      "service": "EC2",
+      "region": "us-west-2",
+      "network_border_group": "us-west-2-lax-1"
     },
     {
       "address": "2606:7b40:1b0f:4300::/56",
@@ -76791,6 +76838,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "address": "2600:f0fb:c00b::/48",
+      "service": "EC2",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1-nyc-2"
+    },
+    {
       "address": "2600:f0fb:f10b::/48",
       "service": "EC2",
       "region": "ap-south-2",
@@ -78355,6 +78408,12 @@
       "service": "AMAZON",
       "region": "GLOBAL",
       "network_border_group": "GLOBAL"
+    },
+    {
+      "address": "2620:107:4000:8c00::/56",
+      "service": "AMAZON",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
     },
     {
       "address": "2a05:d000:1000::/40",
@@ -80941,16 +81000,16 @@
       "retired_at": "2026-11-24T08:42:54.411652+00:00"
     },
     {
-      "address": "2001:3fc6:3c::/47",
-      "retired_at": "2026-11-19T06:13:37.873152+00:00"
-    },
-    {
       "address": "2600:f0f0:c14e::/48",
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
-      "address": "2606:f40:8800::/40",
-      "retired_at": "2026-11-10T06:17:58.574184+00:00"
+      "address": "2001:3fc6:3c::/47",
+      "retired_at": "2026-11-19T06:13:37.873152+00:00"
+    },
+    {
+      "address": "2600:f0f0:4318::/46",
+      "retired_at": "2026-11-14T05:18:16.034176+00:00"
     },
     {
       "address": "2600:f0f0:4324::/46",
@@ -80987,10 +81046,6 @@
     {
       "address": "2600:f0f0:4320::/46",
       "retired_at": "2026-11-14T05:18:16.034176+00:00"
-    },
-    {
-      "address": "2600:f0f0:4318::/46",
-      "retired_at": "2026-11-14T05:18:16.034176+00:00"
     }
   ],
   "source_http": [
@@ -80998,8 +81053,8 @@
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "status": 200,
       "content_type": "application/json",
-      "etag": "\"893b2d5dceece32acb7f63a0af208179\"",
-      "last_modified": "Mon, 07 Dec 2026 04:54:08 GMT"
+      "etag": "\"60112239085e03aaf75435501a4a364b\"",
+      "last_modified": "Tue, 08 Dec 2026 09:26:12 GMT"
     }
   ]
 }
