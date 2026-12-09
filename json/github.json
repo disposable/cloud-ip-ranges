@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-07T06:13:32.476586",
+  "generated_at": "2026-12-09T09:39:26.909792",
   "source_updated_at": null,
   "source": [
     "https://api.github.com/meta"
   ],
-  "last_update": "2026-12-07T06:13:32.476586",
+  "last_update": "2026-12-09T09:39:26.909792",
   "ipv4": [
     "135.235.149.144/28",
     "140.82.112.0/20",
@@ -102,8 +102,7 @@
     "74.161.79.192/28",
     "9.234.106.48/28",
     "9.234.98.160/28",
-    "9.234.98.176/28",
-    "20.201.28.151/32"
+    "9.234.98.176/28"
   ],
   "ipv6": [
     "2606:50c0::/32",
@@ -120,6 +119,22 @@
     },
     {
       "address": "9.234.98.176/28",
+      "category": "hooks"
+    },
+    {
+      "address": "192.30.252.0/22",
+      "category": "hooks"
+    },
+    {
+      "address": "185.199.108.0/22",
+      "category": "hooks"
+    },
+    {
+      "address": "140.82.112.0/20",
+      "category": "hooks"
+    },
+    {
+      "address": "143.55.64.0/20",
       "category": "hooks"
     },
     {
@@ -477,13 +492,17 @@
     {
       "address": "48.204.201.5/32",
       "category": "web"
-    },
-    {
-      "address": "20.201.28.151/32",
-      "retired_at": "2026-11-11T04:57:10.456300+00:00"
     }
   ],
   "details_ipv6": [
+    {
+      "address": "2a0a:a440::/29",
+      "category": "hooks"
+    },
+    {
+      "address": "2606:50c0::/32",
+      "category": "hooks"
+    },
     {
       "address": "2a0a:a440::/29",
       "category": "web"
