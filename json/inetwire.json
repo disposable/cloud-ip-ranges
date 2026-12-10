@@ -23,8 +23,7 @@
   ],
   "ipv6": [
     "2a02:2940:3::/48",
-    "2a02:2940::/48",
-    "2a02:2940::/32"
+    "2a02:2940::/48"
   ],
   "source_http": [
     {
@@ -33,12 +32,6 @@
       "content_type": "application/json; charset=utf-8",
       "etag": null,
       "last_modified": null
-    }
-  ],
-  "details_ipv6": [
-    {
-      "address": "2a02:2940::/32",
-      "retired_at": "2026-11-12T06:01:02.824913+00:00"
     }
   ]
 }

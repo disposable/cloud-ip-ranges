@@ -1,14 +1,15 @@
 {
   "provider": "Anthropic",
   "provider_id": "anthropic",
+  "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-10-22T03:17:35.149491",
-  "source_updated_at": "2026-10-20T00:00:00Z",
+  "generated_at": "2026-12-10T12:59:38.781226",
+  "source_updated_at": "2026-12-08T00:00:00Z",
   "source": [
     "https://claude.com/crawling/bots.json"
   ],
-  "last_update": "2026-10-20T00:00:00Z",
+  "last_update": "2026-12-08T00:00:00Z",
   "ipv4": [
     {
       "address": "216.73.216.0/22",
@@ -77,6 +78,11 @@
     },
     {
       "address": "34.162.153.71/32",
+      "service": null,
+      "scope": null
+    },
+    {
+      "address": "153.61.208.192/27",
       "service": null,
       "scope": null
     }
