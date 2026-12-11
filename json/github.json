@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-10T12:59:38.800687",
+  "generated_at": "2026-12-11T13:40:46.069280",
   "source_updated_at": null,
   "source": [
     "https://api.github.com/meta"
   ],
-  "last_update": "2026-12-10T12:59:38.800687",
+  "last_update": "2026-12-11T13:40:46.069280",
   "ipv4": [
     "134.112.42.64/28",
     "134.112.58.144/28",
@@ -23,7 +23,11 @@
     "172.130.201.80/28",
     "172.130.45.112/28",
     "172.130.99.48/28",
+    "172.131.120.80/28",
+    "172.134.120.128/28",
+    "172.134.53.0/28",
     "172.139.64.112/28",
+    "172.170.96.144/28",
     "172.182.252.130/32",
     "172.182.252.133/32",
     "172.194.155.208/28",
@@ -558,6 +562,22 @@
       "category": "web"
     },
     {
+      "address": "172.134.53.0/28",
+      "category": "web"
+    },
+    {
+      "address": "172.131.120.80/28",
+      "category": "web"
+    },
+    {
+      "address": "172.134.120.128/28",
+      "category": "web"
+    },
+    {
+      "address": "172.170.96.144/28",
+      "category": "web"
+    },
+    {
       "address": "48.202.248.40/32",
       "category": "web"
     },
@@ -617,7 +637,7 @@
       "url": "https://api.github.com/meta",
       "status": 200,
       "content_type": "application/json; charset=utf-8",
-      "etag": "W/\"a64f02eaf14085cc34d11dae4d49a3daa5f0d5ebb6b9356656513235ed446428\"",
+      "etag": "W/\"5491878716533517ae7b2a665939378e3901dee1cd95b6ab49d0094e1567e797\"",
       "last_modified": null
     }
   ]

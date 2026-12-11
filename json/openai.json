@@ -4,7 +4,7 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-10T12:59:38.620628",
+  "generated_at": "2026-12-11T13:40:45.658423",
   "source_updated_at": "2026-01-02T11:00:00.000000",
   "source": [
     "https://openai.com/chatgpt-user.json",
@@ -161,7 +161,6 @@
     "20.192.5.176/28",
     "20.194.1.0/28",
     "20.195.206.224/28",
-    "20.195.206.240/28",
     "20.196.213.160/28",
     "20.196.92.176/28",
     "20.197.251.144/28",
@@ -257,7 +256,6 @@
     "4.201.232.64/28",
     "4.201.52.48/28",
     "4.201.58.144/28",
-    "4.201.67.144/28",
     "4.201.67.32/28",
     "4.205.128.176/28",
     "4.205.27.128/28",
@@ -430,7 +428,9 @@
     "9.223.181.208/28",
     "9.234.96.192/28",
     "9.234.97.96/28",
-    "135.222.99.32/28"
+    "135.222.99.32/28",
+    "20.195.206.240/28",
+    "4.201.67.144/28"
   ],
   "ipv6": [],
   "details_ipv4": [
@@ -1035,11 +1035,6 @@
       "scope": null
     },
     {
-      "address": "20.195.206.240/28",
-      "service": null,
-      "scope": null
-    },
-    {
       "address": "20.196.213.160/28",
       "service": null,
       "scope": null
@@ -1496,11 +1491,6 @@
     },
     {
       "address": "4.201.58.144/28",
-      "service": null,
-      "scope": null
-    },
-    {
-      "address": "4.201.67.144/28",
       "service": null,
       "scope": null
     },
@@ -2522,6 +2512,14 @@
     {
       "address": "135.222.99.32/28",
       "retired_at": "2026-12-04T13:14:21.017027+00:00"
+    },
+    {
+      "address": "20.195.206.240/28",
+      "retired_at": "2026-12-11T14:00:17.265929+00:00"
+    },
+    {
+      "address": "4.201.67.144/28",
+      "retired_at": "2026-12-11T14:00:17.265929+00:00"
     }
   ],
   "details_ipv6": [],
@@ -2530,22 +2528,22 @@
       "url": "https://openai.com/chatgpt-user.json",
       "status": 200,
       "content_type": "application/octet-stream",
-      "etag": "0x8DF51AAFCE96A69",
-      "last_modified": "Fri, 04 Dec 2026 02:04:53 GMT"
+      "etag": "0x8DF571A57908299",
+      "last_modified": "Fri, 11 Dec 2026 00:04:35 GMT"
     },
     {
       "url": "https://openai.com/gptbot.json",
       "status": 200,
       "content_type": "application/json; charset=utf-8",
       "etag": "W/\"4c4f5439a5de299b831d64fbdae91310\"",
-      "last_modified": "Tue, 24 Nov 2026 09:13:48 GMT"
+      "last_modified": "Tue, 22 Sep 2026 17:16:01 GMT"
     },
     {
       "url": "https://openai.com/searchbot.json",
       "status": 200,
       "content_type": "application/json; charset=utf-8",
       "etag": "W/\"99fdd9a538da07ddb06a430cf0c9f328\"",
-      "last_modified": "Tue, 24 Nov 2026 07:03:45 GMT"
+      "last_modified": "Thu, 10 Sep 2026 19:47:04 GMT"
     }
   ]
 }
