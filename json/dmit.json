@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-11-15T05:03:13.731338",
+  "generated_at": "2026-12-15T18:36:50.510525",
   "source_updated_at": null,
   "source": [
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS906"
   ],
-  "last_update": "2026-11-15T05:03:13.731338",
+  "last_update": "2026-12-15T18:36:50.510525",
   "ipv4": [
     "103.117.100.0/23",
     "103.117.102.0/23",
@@ -248,7 +248,9 @@
     "2605:52c0:1::/48",
     "2605:52c0:2001::/48",
     "2605:52c0:2::/48",
-    "2605:52c0:3::/48"
+    "2605:52c0:3::/48",
+    "2a07:aec0:4::/48",
+    "2a07:aec0:8::/48"
   ],
   "source_http": [
     {

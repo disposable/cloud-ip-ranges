@@ -4,13 +4,13 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-01T14:16:42.040600",
+  "generated_at": "2026-12-15T18:19:10.936633",
   "source_updated_at": null,
   "source": [
     "https://config.zscaler.com/api/zscaler.net/hubs/cidr/json/required",
     "https://config.zscaler.com/api/zscaler.net/hubs/cidr/json/recommended"
   ],
-  "last_update": "2026-12-01T14:16:42.040600",
+  "last_update": "2026-12-15T18:19:10.936633",
   "ipv4": [
     {
       "address": "8.25.203.0/24",
@@ -502,6 +502,18 @@
     },
     {
       "address": "220.42.32.0/23",
+      "category": "required"
+    },
+    {
+      "address": "220.42.65.0/24",
+      "category": "required"
+    },
+    {
+      "address": "220.42.66.0/23",
+      "category": "required"
+    },
+    {
+      "address": "220.42.72.0/22",
       "category": "required"
     },
     {

@@ -4,13 +4,13 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-14T12:26:53.290105",
-  "source_updated_at": "2026-12-14T00:11:44.98225",
+  "generated_at": "2026-12-15T18:18:45.511739",
+  "source_updated_at": "2026-12-15T06:05:30.532466",
   "source": [
     "https://www.gstatic.com/ipranges/cloud.json",
     "https://www.gstatic.com/ipranges/goog.json"
   ],
-  "last_update": "2026-12-14T00:11:44.98225",
+  "last_update": "2026-12-15T06:05:30.532466",
   "ipv4": [
     {
       "address": "34.1.208.0/20",
@@ -3603,6 +3603,11 @@
       "scope": "us-central1"
     },
     {
+      "address": "34.183.192.0/20",
+      "service": "Google Cloud",
+      "scope": "us-central1"
+    },
+    {
       "address": "34.184.16.0/22",
       "service": "Google Cloud",
       "scope": "us-central1"
@@ -3629,6 +3634,11 @@
     },
     {
       "address": "34.184.144.0/20",
+      "service": "Google Cloud",
+      "scope": "us-central1"
+    },
+    {
+      "address": "34.184.192.0/20",
       "service": "Google Cloud",
       "scope": "us-central1"
     },
@@ -4068,6 +4078,11 @@
       "scope": "us-east1"
     },
     {
+      "address": "34.183.178.0/24",
+      "service": "Google Cloud",
+      "scope": "us-east1"
+    },
+    {
       "address": "34.184.4.0/23",
       "service": "Google Cloud",
       "scope": "us-east1"
@@ -4089,6 +4104,11 @@
     },
     {
       "address": "34.184.88.0/21",
+      "service": "Google Cloud",
+      "scope": "us-east1"
+    },
+    {
+      "address": "34.184.177.0/24",
       "service": "Google Cloud",
       "scope": "us-east1"
     },
@@ -4559,6 +4579,16 @@
     },
     {
       "address": "34.162.0.0/16",
+      "service": "Google Cloud",
+      "scope": "us-east5"
+    },
+    {
+      "address": "34.183.184.0/21",
+      "service": "Google Cloud",
+      "scope": "us-east5"
+    },
+    {
+      "address": "34.184.184.0/21",
       "service": "Google Cloud",
       "scope": "us-east5"
     },

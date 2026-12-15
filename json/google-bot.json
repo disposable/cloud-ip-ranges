@@ -4,14 +4,14 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-12T13:40:56.746292",
-  "source_updated_at": "2026-12-11T15:55:51.000000",
+  "generated_at": "2026-12-15T18:18:46.007774",
+  "source_updated_at": "2026-12-15T15:56:06.000000",
   "source": [
     "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
     "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
     "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json"
   ],
-  "last_update": "2026-12-11T15:55:51.000000",
+  "last_update": "2026-12-15T15:56:06.000000",
   "ipv4": [
     "107.178.192.0/27",
     "107.178.192.128/27",
@@ -120,6 +120,8 @@
     "136.124.136.32/27",
     "136.124.136.64/27",
     "136.124.138.0/27",
+    "136.124.138.128/27",
+    "136.124.138.160/27",
     "136.124.138.32/27",
     "136.124.138.64/27",
     "136.124.138.96/27",
@@ -865,8 +867,8 @@
     "74.125.219.32/27",
     "74.125.219.64/27",
     "74.125.219.96/27",
-    "136.124.144.0/27",
-    "136.124.144.32/27"
+    "136.124.144.32/27",
+    "136.124.144.0/27"
   ],
   "ipv6": [
     "2001:4860:4801:10::/64",
@@ -1542,6 +1544,8 @@
     "2600:1900:0:440::/64",
     "2600:1900:0:441::/64",
     "2600:1900:0:442::/64",
+    "2600:1900:0:443::/64",
+    "2600:1900:0:444::/64",
     "2600:1900:0:44::/64",
     "2600:1900:0:45::/64",
     "2600:1900:0:46::/64",
@@ -1698,8 +1702,8 @@
     "2600:1900:0:f9::/64",
     "2600:1900:0:f::/64",
     "2600:1900:0:fa::/64",
-    "2600:1900:0:3f0::/64",
-    "2600:1900:0:3f1::/64"
+    "2600:1900:0:3f1::/64",
+    "2600:1900:0:3f0::/64"
   ],
   "details_ipv4": [
     {
@@ -3724,6 +3728,16 @@
     },
     {
       "address": "136.124.138.0/27",
+      "service": null,
+      "scope": null
+    },
+    {
+      "address": "136.124.138.128/27",
+      "service": null,
+      "scope": null
+    },
+    {
+      "address": "136.124.138.160/27",
       "service": null,
       "scope": null
     },
@@ -5963,11 +5977,11 @@
       "scope": null
     },
     {
-      "address": "136.124.144.0/27",
+      "address": "136.124.144.32/27",
       "retired_at": "2026-12-04T00:00:58.447415+00:00"
     },
     {
-      "address": "136.124.144.32/27",
+      "address": "136.124.144.0/27",
       "retired_at": "2026-12-04T00:00:58.447415+00:00"
     }
   ],
@@ -9338,6 +9352,16 @@
       "scope": null
     },
     {
+      "address": "2600:1900:0:443::/64",
+      "service": null,
+      "scope": null
+    },
+    {
+      "address": "2600:1900:0:444::/64",
+      "service": null,
+      "scope": null
+    },
+    {
       "address": "2600:1900:0:44::/64",
       "service": null,
       "scope": null
@@ -10118,11 +10142,11 @@
       "scope": null
     },
     {
-      "address": "2600:1900:0:3f0::/64",
+      "address": "2600:1900:0:3f1::/64",
       "retired_at": "2026-12-04T00:00:58.447415+00:00"
     },
     {
-      "address": "2600:1900:0:3f1::/64",
+      "address": "2600:1900:0:3f0::/64",
       "retired_at": "2026-12-04T00:00:58.447415+00:00"
     }
   ],
@@ -10132,21 +10156,21 @@
       "status": 200,
       "content_type": "application/json",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 15:56:34 GMT"
+      "last_modified": "Tue, 15 Dec 2026 15:57:03 GMT"
     },
     {
       "url": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
       "status": 200,
       "content_type": "application/json",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 15:56:34 GMT"
+      "last_modified": "Tue, 15 Dec 2026 15:57:03 GMT"
     },
     {
       "url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
       "status": 200,
       "content_type": "application/json",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 15:56:34 GMT"
+      "last_modified": "Tue, 15 Dec 2026 15:57:03 GMT"
     }
   ]
 }
