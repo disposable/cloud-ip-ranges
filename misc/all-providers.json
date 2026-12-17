@@ -1,6 +1,6 @@
 {
   "provider": "All Providers",
-  "generated_at": "2026-12-16T11:22:48.714986",
+  "generated_at": "2026-12-17T05:00:01.285714",
   "provider_count": 2,
   "providers": [
     {
@@ -11,9 +11,9 @@
       "source": [
         "https://api.cloudflare.com/local-ip-ranges.csv"
       ],
-      "last_update": "2026-12-16T11:22:37.012229",
-      "ipv4_count": 66083,
-      "ipv6_count": 86545
+      "last_update": "2026-12-17T04:59:49.526317",
+      "ipv4_count": 66098,
+      "ipv6_count": 86556
     },
     {
       "provider": "Starlink",
@@ -23,7 +23,7 @@
       "source": [
         "https://geoip.starlinkisp.net/feed.csv"
       ],
-      "last_update": "2026-12-16T11:22:47.969024",
+      "last_update": "2026-12-17T05:00:00.540937",
       "ipv4_count": 6092,
       "ipv6_count": 7894
     }
@@ -270,12 +270,7 @@
     "104.22.232.0/21",
     "104.22.240.0/20",
     "104.23.32.0/19",
-    "104.23.64.0/19",
-    "104.23.96.0/20",
-    "104.23.112.0/21",
-    "104.23.121.0/24",
-    "104.23.122.0/23",
-    "104.23.124.0/22",
+    "104.23.64.0/18",
     "104.23.128.0/22",
     "104.23.132.0/23",
     "104.23.135.0/24",
@@ -3905,7 +3900,9 @@
     "104.30.184.8/29",
     "104.30.184.16/28",
     "104.30.184.32/27",
-    "104.30.184.64/29",
+    "104.30.184.64/28",
+    "104.30.184.80/31",
+    "104.30.184.82/32",
     "104.31.0.128/28",
     "104.31.0.152/30",
     "104.31.0.160/27",
@@ -5442,13 +5439,8 @@
     "2a09:bac0:1000:1934::/64",
     "2a09:bac0:1000:1947::/64",
     "2a09:bac0:1000:1948::/61",
-    "2a09:bac0:1000:1950::/62",
-    "2a09:bac0:1000:1954::/63",
-    "2a09:bac0:1000:1961::/64",
-    "2a09:bac0:1000:1962::/63",
-    "2a09:bac0:1000:1964::/62",
-    "2a09:bac0:1000:1968::/61",
-    "2a09:bac0:1000:1970::/60",
+    "2a09:bac0:1000:1950::/60",
+    "2a09:bac0:1000:1960::/59",
     "2a09:bac0:1000:1980::/61",
     "2a09:bac0:1000:1988::/62",
     "2a09:bac0:1000:198c::/63",
@@ -33772,22 +33764,7 @@
     "104.23.32.0/19": [
       "cloudflare-warp"
     ],
-    "104.23.64.0/19": [
-      "cloudflare-warp"
-    ],
-    "104.23.96.0/20": [
-      "cloudflare-warp"
-    ],
-    "104.23.112.0/21": [
-      "cloudflare-warp"
-    ],
-    "104.23.121.0/24": [
-      "cloudflare-warp"
-    ],
-    "104.23.122.0/23": [
-      "cloudflare-warp"
-    ],
-    "104.23.124.0/22": [
+    "104.23.64.0/18": [
       "cloudflare-warp"
     ],
     "104.23.128.0/22": [
@@ -44677,7 +44654,13 @@
     "104.30.184.32/27": [
       "cloudflare-warp"
     ],
-    "104.30.184.64/29": [
+    "104.30.184.64/28": [
+      "cloudflare-warp"
+    ],
+    "104.30.184.80/31": [
+      "cloudflare-warp"
+    ],
+    "104.30.184.82/32": [
       "cloudflare-warp"
     ],
     "104.31.0.128/28": [
@@ -49282,25 +49265,10 @@
     "2a09:bac0:1000:1948::/61": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1950::/62": [
+    "2a09:bac0:1000:1950::/60": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1954::/63": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1961::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1962::/63": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1964::/62": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1968::/61": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1970::/60": [
+    "2a09:bac0:1000:1960::/59": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1980::/61": [
@@ -132207,6 +132175,7 @@
     "104.30.183.9/32",
     "153.67.64.0/24",
     "153.67.65.0/24",
+    "162.158.200.0/22",
     "172.68.60.0/22",
     "172.70.197.0/24",
     "188.92.250.0/25",
@@ -132222,17 +132191,6 @@
     "2a09:bac0:1000:110d::/64",
     "2a09:bac0:1000:110e::/64",
     "2a09:bac0:1000:184f::/64",
-    "2a09:bac0:1000:1956::/64",
-    "2a09:bac0:1000:1957::/64",
-    "2a09:bac0:1000:1958::/64",
-    "2a09:bac0:1000:1959::/64",
-    "2a09:bac0:1000:195a::/64",
-    "2a09:bac0:1000:195b::/64",
-    "2a09:bac0:1000:195c::/64",
-    "2a09:bac0:1000:195d::/64",
-    "2a09:bac0:1000:195e::/64",
-    "2a09:bac0:1000:195f::/64",
-    "2a09:bac0:1000:1960::/64",
     "2a09:bac0:1000:198e::/64",
     "2a09:bac0:1000:198f::/64",
     "2a09:bac0:1000:1990::/64",
@@ -132311,175 +132269,37 @@
     "2a09:bac0:476::/48"
   ],
   "retired_ip_providers": {
-    "104.28.147.18/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.149.47/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.139/32": [
-      "cloudflare-warp"
-    ],
-    "172.68.60.0/22": [
-      "cloudflare-warp"
-    ],
-    "104.28.143.118/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.208/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.20/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.147.20/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.139/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.149.28/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.227/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.143.31/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.205/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.206/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.193/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.49/32": [
-      "cloudflare-warp"
-    ],
-    "104.29.22.0/24": [
-      "cloudflare-warp"
-    ],
-    "104.28.143.32/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.147.19/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.229/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.240/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.206/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.23/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.159.100/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.159.172/32": [
-      "cloudflare-warp"
-    ],
-    "104.30.168.208/32": [
-      "cloudflare-warp"
-    ],
-    "104.30.175.251/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.147.27/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.147.52/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.149.204/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.149.27/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.149.46/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.149.48/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.207/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.203/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.142.70/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.143.130/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.147.17/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.230/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.244/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.144/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.159.153/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.136/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.228/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.28/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.156.241/32": [
+    "104.28.148.110/32": [
       "cloudflare-warp"
     ],
     "104.28.149.193/32": [
       "cloudflare-warp"
     ],
-    "104.30.168.209/32": [
+    "104.28.157.24/32": [
       "cloudflare-warp"
     ],
     "104.28.157.46/32": [
       "cloudflare-warp"
     ],
-    "104.28.157.24/32": [
+    "104.30.168.209/32": [
       "cloudflare-warp"
     ],
-    "104.28.148.240/32": [
+    "104.28.148.138/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.228/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.241/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.22/32": [
       "cloudflare-warp"
     ],
     "104.28.157.48/32": [
       "cloudflare-warp"
     ],
     "104.28.157.50/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.228/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.111/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.148.138/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.157.22/32": [
       "cloudflare-warp"
     ],
     "104.28.148.141/32": [
@@ -132500,25 +132320,31 @@
     "104.28.157.204/32": [
       "cloudflare-warp"
     ],
-    "104.28.147.26/32": [
-      "cloudflare-warp"
-    ],
     "104.28.143.119/32": [
       "cloudflare-warp"
     ],
-    "104.28.148.110/32": [
+    "104.28.148.111/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.148/32": [
       "cloudflare-warp"
     ],
     "104.28.148.149/32": [
       "cloudflare-warp"
     ],
-    "104.28.156.229/32": [
-      "cloudflare-warp"
-    ],
     "104.28.149.144/32": [
       "cloudflare-warp"
     ],
-    "104.28.148.148/32": [
+    "104.28.156.229/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.16/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.26/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.227/32": [
       "cloudflare-warp"
     ],
     "104.28.157.252/32": [
@@ -132527,16 +132353,13 @@
     "104.28.157.47/32": [
       "cloudflare-warp"
     ],
-    "104.28.148.227/32": [
-      "cloudflare-warp"
-    ],
-    "104.28.147.16/32": [
-      "cloudflare-warp"
-    ],
     "104.28.148.241/32": [
       "cloudflare-warp"
     ],
     "104.28.157.37/32": [
+      "cloudflare-warp"
+    ],
+    "162.158.200.0/22": [
       "cloudflare-warp"
     ],
     "104.28.143.129/32": [
@@ -132584,7 +132407,142 @@
     "104.30.180.36/32": [
       "cloudflare-warp"
     ],
-    "104.30.183.54/32": [
+    "104.28.148.240/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.229/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.52/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.149.204/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.149.27/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.149.46/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.149.48/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.207/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.203/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.18/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.149.47/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.139/32": [
+      "cloudflare-warp"
+    ],
+    "172.68.60.0/22": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.27/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.143.118/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.208/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.20/32": [
+      "cloudflare-warp"
+    ],
+    "104.29.22.0/24": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.49/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.193/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.206/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.205/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.143.31/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.28/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.228/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.136/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.159.153/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.144/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.244/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.230/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.17/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.143.130/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.143.32/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.19/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.240/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.206/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.157.23/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.159.100/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.159.172/32": [
+      "cloudflare-warp"
+    ],
+    "104.30.168.208/32": [
+      "cloudflare-warp"
+    ],
+    "104.30.175.251/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.142.70/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.147.20/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.148.139/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.149.28/32": [
+      "cloudflare-warp"
+    ],
+    "104.28.156.227/32": [
       "cloudflare-warp"
     ],
     "104.30.183.8/32": [
@@ -132608,9 +132566,6 @@
     "104.30.183.114/32": [
       "cloudflare-warp"
     ],
-    "104.30.183.115/32": [
-      "cloudflare-warp"
-    ],
     "104.30.183.113/32": [
       "cloudflare-warp"
     ],
@@ -132618,6 +132573,9 @@
       "cloudflare-warp"
     ],
     "104.30.183.51/32": [
+      "cloudflare-warp"
+    ],
+    "104.30.183.54/32": [
       "cloudflare-warp"
     ],
     "104.30.182.223/32": [
@@ -132635,85 +132593,16 @@
     "104.30.183.53/32": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1957::/64": [
+    "104.30.183.115/32": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1958::/64": [
+    "2a09:bac0:1000:1a85::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1959::/64": [
+    "2a09:bac0:1000:1993::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1a36::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a79::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a87::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a89::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:195b::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1990::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a84::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a88::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a32::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:198e::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a33::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a37::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a7c::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a7d::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:195a::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:195d::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a3b::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a38::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:195c::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a3a::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a7b::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a82::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a86::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a7f::/64": [
+    "2a09:bac0:1000:1a77::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1a81::/64": [
@@ -132722,22 +132611,16 @@
     "2a09:bac0:1000:1a8b::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1993::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:195f::/64": [
-      "cloudflare-warp"
-    ],
     "2a09:bac0:1000:198f::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1a34::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1a31::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1a77::/64": [
+    "2a09:bac0:1000:1a34::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a7f::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1a8a::/64": [
@@ -132767,9 +132650,6 @@
     "2a09:bac0:1001:6e8::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:195e::/64": [
-      "cloudflare-warp"
-    ],
     "2a09:bac0:1000:110d::/64": [
       "cloudflare-warp"
     ],
@@ -132779,9 +132659,6 @@
     "2a09:bac0:1000:110e::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1960::/64": [
-      "cloudflare-warp"
-    ],
     "2a09:bac0:1000:1a35::/64": [
       "cloudflare-warp"
     ],
@@ -132789,9 +132666,6 @@
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:184f::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1956::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1991::/64": [
@@ -132815,13 +132689,67 @@
     "2a09:bac0:1000:1a7e::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1a85::/64": [
+    "2a09:bac0:1000:1a3b::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1be7::/64": [
+    "2a09:bac0:1000:1a38::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c0c::/64": [
+    "2a09:bac0:1000:1a86::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a82::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a7d::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a7c::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a37::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a33::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1990::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a84::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a88::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:198e::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a7b::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a3a::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a89::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a79::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a32::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a87::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1a36::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1c0b::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1c3b::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1b94::/64": [
@@ -132851,19 +132779,22 @@
     "2a09:bac0:1000:1b93::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1b7f::/64": [
+    "2a09:bac0:1000:1b98::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1b9a::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c0b::/64": [
+    "2a09:bac0:1000:1c0c::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1c0d::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1c0f::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c0d::/64": [
+    "2a09:bac0:1000:1b7f::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1c10::/64": [
@@ -132890,10 +132821,13 @@
     "2a09:bac0:1000:1c3d::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c3a::/64": [
+    "2a09:bac0:1000:1be7::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1be8::/64": [
+      "cloudflare-warp"
+    ],
+    "2a09:bac0:1000:1c3a::/64": [
       "cloudflare-warp"
     ],
     "2a09:bac0:1000:1bea::/64": [
@@ -132902,11 +132836,8 @@
     "2a09:bac0:1000:1be9::/64": [
       "cloudflare-warp"
     ],
-    "2a09:bac0:1000:1c3b::/64": [
-      "cloudflare-warp"
-    ],
-    "2a09:bac0:1000:1b98::/64": [
-      "cloudflare-warp"
+    "9.246.175.0/24": [
+      "starlink"
     ],
     "188.92.251.128/25": [
       "starlink"
@@ -132917,16 +132848,13 @@
     "188.92.250.128/25": [
       "starlink"
     ],
-    "9.246.174.0/24": [
-      "starlink"
-    ],
-    "9.246.175.0/24": [
-      "starlink"
-    ],
     "188.92.250.0/25": [
       "starlink"
     ],
     "153.67.65.0/24": [
+      "starlink"
+    ],
+    "9.246.174.0/24": [
       "starlink"
     ],
     "153.67.64.0/24": [
@@ -132936,6 +132864,6 @@
       "starlink"
     ]
   },
-  "retired_ipv4_count": 116,
-  "retired_ipv6_count": 92
+  "retired_ipv4_count": 117,
+  "retired_ipv6_count": 81
 }
