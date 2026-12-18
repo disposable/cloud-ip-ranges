@@ -1,7 +1,7 @@
 # provider: Leaseweb
 # category: cloud
 # source: RADB::AS-LEASEWEB, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS7203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS15003, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS16265, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS18875, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS19148, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS22476, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS25847, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS26516, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS27411, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS28203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS28753, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS30633, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS32613, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46095, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46269, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46861, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS55271, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59253, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60626, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60781, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS133752, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134351, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136988, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS205544, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS393595, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS393886, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS394380, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS395467, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS395954, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396190, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396362, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS397408
-# last_update: 2026-12-17T04:54:11.630541
+# last_update: 2026-12-18T04:13:58.197501
 
 103.101.128.0/22
 103.119.218.0/24
@@ -367,13 +367,9 @@
 153.79.65.0/24
 153.79.66.0/24
 153.79.67.0/24
-154.17.148.0/24
 154.17.163.0/24
 154.27.210.0/24
 154.27.211.0/24
-154.29.6.0/24
-154.36.110.0/24
-154.36.92.0/23
 157.254.3.0/24
 158.228.0.0/24
 158.228.1.0/24
@@ -671,7 +667,6 @@
 178.239.119.0/24
 178.250.16.0/24
 178.250.18.0/24
-178.83.106.0/24
 178.83.88.0/24
 178.83.90.0/24
 178.83.92.0/24
@@ -941,13 +936,10 @@
 203.24.92.0/24
 203.9.150.0/24
 204.19.134.0/24
-204.217.159.0/24
-204.217.160.0/23
 205.189.160.0/24
 205.236.34.0/24
 206.214.208.0/21
 206.214.216.0/21
-206.232.68.0/22
 206.83.129.0/24
 206.83.131.0/24
 207.244.64.0/18
@@ -1725,6 +1717,7 @@
 82.39.158.0/23
 82.39.182.0/23
 82.39.226.0/23
+82.41.172.0/23
 82.41.197.0/24
 82.41.44.0/23
 82.41.80.0/23
@@ -1915,7 +1908,6 @@
 2a06:35c2::/32
 2a06:3600::/29
 2a06:3bc0::/29
-2a06:a5c0::/29
 2a06:ab00::/32
 2a07:8a40::/29
 2a09:17c0:33::/48
@@ -2002,8 +1994,6 @@
 2a0f:1740::/29
 2a0f:17c0::/29
 2a0f:1940::/29
-2a0f:19c0::/29
-2a0f:1ac0::/29
 2a0f:1e00:123::/48
 2a0f:1e00:456::/48
 2a0f:1e00:987::/48
@@ -2042,8 +2032,6 @@
 2a0f:d940::/29
 2a0f:d9c0::/29
 2a0f:db40::/29
-2a0f:e040::/29
-2a0f:e0c0::/29
 2a0f:e1c1:11::/48
 2a0f:e1c6::/32
 2a0f:e1c7:23::/48
@@ -2054,7 +2042,6 @@
 2a0f:e200::/48
 2a0f:e204::/32
 2a0f:e440::/29
-2a0f:e600::/29
 2a0f:e6c2:10::/48
 2a0f:e6c5::/32
 2a0f:e6c6:33::/48
@@ -2068,10 +2055,8 @@
 2a0f:e8c0::/29
 2a0f:ea44:33::/48
 2a0f:ea82::/32
-2a10:31c0::/29
 2a10:32c0::/29
 2a10:35c0::/29
-2a10:3740::/29
 2a10:6700::/29
 2a10:67c6::/32
 2a10:68c0::/32
@@ -2080,7 +2065,6 @@
 2a10:b5c1::/32
 2a10:fdc0::/29
 2a11:1700::/29
-2a11:1c40::/29
 2a11:2240::/29
 2a11:2340::/29
 2a11:2ec0::/29
@@ -2140,7 +2124,6 @@
 2a12:b600::/29
 2a12:c000::/29
 2a12:cd00::/29
-2a12:d540::/29
 2a12:d5c0::/29
 2a12:ecc0:33::/48
 2a12:ecc0:44::/48
@@ -2183,35 +2166,46 @@
 2a13:fb00::/29
 2a14:6881::/32
 92.249.24.0/24
-162.249.59.0/24
+45.133.211.0/24
+204.217.159.0/24
 154.30.8.0/24
 154.37.92.0/23
 204.217.154.0/23
+206.232.68.0/22
 206.232.52.0/23
 45.159.146.0/24
 45.159.145.0/24
 204.217.133.0/24
+154.17.148.0/24
 173.234.208.0/22
-193.5.125.0/24
+154.29.6.0/24
+154.36.92.0/23
 173.234.214.0/23
-45.133.211.0/24
+204.217.160.0/23
 204.217.210.0/24
+154.36.110.0/24
 45.159.147.0/24
-45.154.228.0/24
-2a10:68c6::/32
+178.83.106.0/24
+2a11:1c40::/29
 2a0f:6280:1053::/48
+2a0f:e040::/29
 2a13:d45::/32
+2a12:d540::/29
 2a0f:6280:1051::/48
 2a0f:e7c1::/32
 2a0a:1400::/29
+2a0f:1ac0::/29
+2a0f:e600::/29
+2a10:31c0::/29
 2a0e:f200:154::/48
+2a0f:e0c0::/29
 2a0e:15c5:acab::/48
-2a0f:8100::/29
 2a0c:7881:aa23::/48
+2a0f:19c0::/29
 2a0f:cc00::/29
+2a06:a5c0::/29
+2a10:3740::/29
 2a0f:3043::/32
-2a0f:e1c7:1::/48
-2a13:e101:2::/48
 2a13:8c82:3::/48
 2a13:e102:3::/48
 2a13:e107:22::/48
@@ -2219,3 +2213,5 @@
 2a0f:7d06:66::/48
 2a10:37c0::/29
 2a0e:1a80:2541::/48
+2a0f:e1c7:1::/48
+2a13:e101:2::/48

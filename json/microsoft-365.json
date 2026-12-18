@@ -4,10 +4,10 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "Microsoft 365 Worldwide instance endpoints ONLY. Includes Exchange, SharePoint, Skype, Common services. Does NOT include Azure service tags or general Microsoft networks.",
-  "generated_at": "2026-12-17T04:40:30.119594",
+  "generated_at": "2026-12-18T03:56:45.689478",
   "source_updated_at": "2026113000",
   "source": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-ip-web-service",
-  "last_update": "2026-12-17T04:40:30.119594",
+  "last_update": "2026-12-18T03:56:45.689478",
   "ipv4": [
     "104.146.128.0/17",
     "104.47.0.0/17",
@@ -229,7 +229,7 @@
     },
     {
       "address": "52.112.0.0/14",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -238,7 +238,7 @@
     },
     {
       "address": "52.122.0.0/15",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -530,7 +530,7 @@
     },
     {
       "address": "2603:1063::/38",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -539,7 +539,7 @@
     },
     {
       "address": "2603:1027::/48",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -548,7 +548,7 @@
     },
     {
       "address": "2603:1037::/48",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -557,7 +557,7 @@
     },
     {
       "address": "2603:1047::/48",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -566,7 +566,7 @@
     },
     {
       "address": "2603:1057::/48",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -575,7 +575,7 @@
     },
     {
       "address": "2620:1ec:6::/48",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -584,7 +584,7 @@
     },
     {
       "address": "2620:1ec:40::/42",
-      "serviceArea": "Skype",
+      "serviceArea": "MicrosoftTeams",
       "category": "Allow",
       "endpointId": 12,
       "required": true,
@@ -874,7 +874,7 @@
     }
   ],
   "source_http": [
-    "https://endpoints.office.com/version/worldwide?clientrequestid=6c60ea2e-a342-4494-9796-6d3b2a9d7f48",
-    "https://endpoints.office.com/endpoints/worldwide?clientrequestid=6c60ea2e-a342-4494-9796-6d3b2a9d7f48"
+    "https://endpoints.office.com/version/worldwide?clientrequestid=16ee465d-bd0f-423b-a329-018143472511",
+    "https://endpoints.office.com/endpoints/worldwide?clientrequestid=16ee465d-bd0f-423b-a329-018143472511"
   ]
 }

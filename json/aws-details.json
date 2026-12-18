@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-17T04:39:58.218547",
-  "source_updated_at": "2026-12-17-00-57-05",
+  "generated_at": "2026-12-18T03:56:06.627368",
+  "source_updated_at": "2026-12-18-01-07-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-17-00-57-05",
+  "last_update": "2026-12-18-01-07-05",
   "ipv4": [
     {
       "address": "3.4.12.4/32",
@@ -27888,12 +27888,6 @@
       "network_border_group": "ap-southeast-1-sggov-sin-1b"
     },
     {
-      "address": "103.14.4.0/23",
-      "service": "AMAZON",
-      "region": "us-east-2",
-      "network_border_group": "us-east-2"
-    },
-    {
       "address": "150.222.15.127/32",
       "service": "AMAZON",
       "region": "us-east-1",
@@ -34638,6 +34632,12 @@
       "network_border_group": "ap-southeast-5"
     },
     {
+      "address": "56.70.108.0/23",
+      "service": "AMAZON",
+      "region": "ap-southeast-5",
+      "network_border_group": "ap-southeast-5"
+    },
+    {
       "address": "3.102.47.0/24",
       "service": "AMAZON",
       "region": "ap-southeast-6",
@@ -35068,6 +35068,12 @@
       "service": "AMAZON",
       "region": "eu-central-1",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "address": "16.18.246.0/23",
+      "service": "AMAZON",
+      "region": "eu-central-2",
+      "network_border_group": "eu-central-2"
     },
     {
       "address": "16.62.140.0/25",
@@ -36150,6 +36156,12 @@
       "network_border_group": "sa-west-1"
     },
     {
+      "address": "83.161.62.0/23",
+      "service": "AMAZON",
+      "region": "sa-west-1",
+      "network_border_group": "sa-west-1"
+    },
+    {
       "address": "100.27.238.0/23",
       "service": "AMAZON",
       "region": "us-east-1",
@@ -36373,6 +36385,12 @@
     },
     {
       "address": "32.203.32.0/23",
+      "service": "AMAZON",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "32.203.36.0/23",
       "service": "AMAZON",
       "region": "us-east-1",
       "network_border_group": "us-east-1"
@@ -51118,12 +51136,6 @@
       "service": "EC2",
       "region": "ap-southeast-1",
       "network_border_group": "ap-southeast-1-sggov-sin-1b"
-    },
-    {
-      "address": "103.14.4.0/23",
-      "service": "EC2",
-      "region": "us-east-2",
-      "network_border_group": "us-east-2"
     },
     {
       "address": "198.41.100.0/24",
