@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-25T07:16:50.263735",
+  "generated_at": "2026-12-19T04:09:50.226128",
   "source_updated_at": null,
   "source": [
     "https://yandex.cloud/en/docs/security/ip-list"
   ],
-  "last_update": "2026-11-25T07:16:50.263735",
+  "last_update": "2026-12-19T04:09:50.226128",
   "ipv4": [
     {
       "address": "1.7.85.85/32",
@@ -113,6 +113,10 @@
     },
     {
       "address": "153.51.96.0/19",
+      "service": "Virtual Private Cloud"
+    },
+    {
+      "address": "153.51.160.0/19",
       "service": "Virtual Private Cloud"
     },
     {
