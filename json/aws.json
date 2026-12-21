@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-20T03:39:56.875394",
-  "source_updated_at": "2026-12-20-01-47-05",
+  "generated_at": "2026-12-21T03:57:23.346609",
+  "source_updated_at": "2026-12-20-12-47-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-20-01-47-05",
+  "last_update": "2026-12-20-12-47-05",
   "ipv4": [
     "1.178.1.0/24",
     "1.178.10.0/24",
@@ -5094,6 +5094,7 @@
     "43.210.10.0/23",
     "43.210.12.0/23",
     "43.210.244.128/25",
+    "43.211.168.0/23",
     "43.211.44.0/22",
     "43.212.0.0/15",
     "43.212.135.0/28",
@@ -46435,6 +46436,12 @@
       "network_border_group": "ap-southeast-7"
     },
     {
+      "address": "43.211.168.0/23",
+      "service": "AMAZON",
+      "region": "ap-southeast-7",
+      "network_border_group": "ap-southeast-7"
+    },
+    {
       "address": "15.156.212.0/22",
       "service": "AMAZON",
       "region": "ca-central-1",
@@ -81422,8 +81429,8 @@
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "status": 200,
       "content_type": "application/json",
-      "etag": "\"88d6ea42c1214497c4b9e5ffd228a79f\"",
-      "last_modified": "Sun, 20 Dec 2026 03:26:59 GMT"
+      "etag": "\"f7b00406aafb64ff28cf5187bfbcd819\"",
+      "last_modified": "Sun, 20 Dec 2026 14:57:20 GMT"
     }
   ]
 }
