@@ -1,7 +1,7 @@
 # provider: Leaseweb
 # category: cloud
 # source: RADB::AS-LEASEWEB, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS7203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS15003, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS16265, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS18875, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS19148, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS22476, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS25847, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS26516, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS27411, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS28203, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS28753, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS30633, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS32613, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46095, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46269, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS46861, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS55271, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS59253, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60626, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS60781, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS133752, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS134351, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136988, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS205544, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS393595, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS393886, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS394380, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS395467, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS395954, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396190, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS396362, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS397408
-# last_update: 2026-12-19T04:07:04.771809
+# last_update: 2026-12-22T05:50:53.869486
 
 103.101.128.0/22
 103.119.218.0/24
@@ -936,7 +936,10 @@
 203.23.128.0/24
 203.24.92.0/24
 203.9.150.0/24
+204.138.156.0/24
+204.138.157.0/24
 204.19.134.0/24
+205.189.135.0/24
 205.189.160.0/24
 205.236.34.0/24
 206.214.208.0/21
@@ -995,6 +998,7 @@
 216.183.246.0/24
 216.22.0.0/18
 216.245.88.0/24
+216.30.170.0/24
 216.38.48.0/20
 216.6.225.0/24
 216.6.228.0/24
@@ -1656,12 +1660,10 @@
 82.150.152.0/24
 82.192.64.0/19
 82.21.230.0/24
-82.21.232.0/24
 82.21.250.0/24
 82.21.251.0/24
 82.21.252.0/24
 82.22.221.0/24
-82.22.228.0/24
 82.22.234.0/24
 82.22.251.0/24
 82.22.252.0/24
@@ -1671,8 +1673,6 @@
 82.23.180.0/24
 82.23.182.0/24
 82.23.200.0/24
-82.23.213.0/24
-82.23.220.0/24
 82.23.241.0/24
 82.23.242.0/24
 82.24.160.0/23
@@ -1683,29 +1683,21 @@
 82.24.69.0/24
 82.25.166.0/23
 82.25.172.0/23
-82.25.221.0/24
 82.25.251.0/24
 82.25.252.0/24
 82.25.30.0/24
 82.26.127.0/24
-82.26.209.0/24
-82.26.215.0/24
 82.26.224.0/24
-82.26.227.0/24
 82.26.251.0/24
 82.26.252.0/24
 82.27.208.0/24
-82.27.209.0/24
-82.27.211.0/24
 82.27.215.0/24
 82.27.221.0/24
-82.27.224.0/24
 82.27.230.0/24
 82.27.251.0/24
 82.27.252.0/24
 82.29.208.0/24
 82.29.231.0/24
-82.29.232.0/24
 82.29.250.0/24
 82.29.251.0/24
 82.29.252.0/24
@@ -2165,34 +2157,45 @@
 2a13:f900::/29
 2a13:fb00::/29
 2a14:6881::/32
-92.249.24.0/24
+82.27.209.0/24
+82.26.227.0/24
+82.23.220.0/24
+82.26.209.0/24
+82.29.232.0/24
 204.217.159.0/24
 154.30.8.0/24
-154.37.92.0/23
+92.249.24.0/24
+45.159.147.0/24
+82.25.221.0/24
+82.27.224.0/24
 204.217.154.0/23
 206.232.68.0/22
 206.232.52.0/23
 45.159.146.0/24
+82.26.215.0/24
 45.159.145.0/24
 204.217.133.0/24
 154.17.148.0/24
 173.234.208.0/22
 154.29.6.0/24
+82.22.228.0/24
 154.36.92.0/23
 173.234.214.0/23
 45.133.211.0/24
+82.21.232.0/24
 204.217.160.0/23
 204.217.210.0/24
+82.23.213.0/24
+82.27.211.0/24
 154.36.110.0/24
-45.159.147.0/24
+154.37.92.0/23
 178.83.106.0/24
-2a0f:19c0::/29
+2a0f:6280:1051::/48
 2a11:1c40::/29
 2a0f:6280:1053::/48
 2a0f:e040::/29
 2a13:d45::/32
 2a12:d540::/29
-2a0f:6280:1051::/48
 2a0f:e7c1::/32
 2a0a:1400::/29
 2a0f:1ac0::/29
@@ -2202,6 +2205,7 @@
 2a0f:e0c0::/29
 2a0e:15c5:acab::/48
 2a0c:7881:aa23::/48
+2a0f:19c0::/29
 2a0f:cc00::/29
 2a0f:e1c6::/32
 2a06:a5c0::/29

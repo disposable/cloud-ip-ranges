@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "bgp_announced",
   "coverage_notes": "BGP-announced prefixes for the ASN(s)",
-  "generated_at": "2026-12-16T11:17:23.140540",
+  "generated_at": "2026-12-22T05:53:19.869739",
   "source_updated_at": null,
   "source": [
     "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS34665"
   ],
-  "last_update": "2026-12-16T11:17:23.140540",
+  "last_update": "2026-12-22T05:53:19.869739",
   "ipv4": [
     "146.185.204.0/22",
     "146.185.223.0/24",
@@ -25,7 +25,6 @@
     "185.206.250.0/24",
     "185.228.74.0/24",
     "185.230.53.0/24",
-    "185.250.53.0/24",
     "188.143.232.0/22",
     "188.143.232.0/23",
     "188.143.235.0/24",
@@ -186,7 +185,8 @@
     "95.215.0.0/23",
     "95.215.0.0/24",
     "95.215.1.0/24",
-    "95.215.2.0/23"
+    "95.215.2.0/23",
+    "185.250.53.0/24"
   ],
   "ipv6": [
     "2a00:1d78:100:1c0::/58",
@@ -205,6 +205,12 @@
       "content_type": "application/json; charset=utf-8",
       "etag": null,
       "last_modified": null
+    }
+  ],
+  "details_ipv4": [
+    {
+      "address": "185.250.53.0/24",
+      "retired_at": "2026-12-22T05:55:50.149800+00:00"
     }
   ]
 }
