@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-22T05:33:28.748383",
-  "source_updated_at": "2026-12-22-01-47-05",
+  "generated_at": "2026-12-23T04:47:42.607151",
+  "source_updated_at": "2026-12-23-01-47-06",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-22-01-47-05",
+  "last_update": "2026-12-23-01-47-06",
   "ipv4": [
     {
       "address": "3.4.12.4/32",
@@ -62851,6 +62851,12 @@
     },
     {
       "address": "32.202.234.0/23",
+      "service": "EFS",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "32.203.38.0/23",
       "service": "EFS",
       "region": "us-east-1",
       "network_border_group": "us-east-1"

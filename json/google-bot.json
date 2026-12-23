@@ -4,14 +4,14 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-22T05:33:30.374976",
-  "source_updated_at": "2026-12-21T15:56:11.000000",
+  "generated_at": "2026-12-23T04:47:44.529209",
+  "source_updated_at": "2026-12-22T15:55:40.000000",
   "source": [
     "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
     "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
     "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json"
   ],
-  "last_update": "2026-12-21T15:56:11.000000",
+  "last_update": "2026-12-22T15:55:40.000000",
   "ipv4": [
     "107.178.192.0/27",
     "107.178.192.128/27",
@@ -867,8 +867,8 @@
     "74.125.219.32/27",
     "74.125.219.64/27",
     "74.125.219.96/27",
-    "136.124.144.32/27",
-    "136.124.144.0/27"
+    "136.124.144.0/27",
+    "136.124.144.32/27"
   ],
   "ipv6": [
     "2001:4860:4801:10::/64",
@@ -5977,11 +5977,11 @@
       "scope": null
     },
     {
-      "address": "136.124.144.32/27",
+      "address": "136.124.144.0/27",
       "retired_at": "2026-12-04T00:00:58.447415+00:00"
     },
     {
-      "address": "136.124.144.0/27",
+      "address": "136.124.144.32/27",
       "retired_at": "2026-12-04T00:00:58.447415+00:00"
     }
   ],
@@ -10156,21 +10156,21 @@
       "status": 200,
       "content_type": "application/json",
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 15:56:47 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:56:19 GMT"
     },
     {
       "url": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
       "status": 200,
       "content_type": "application/json",
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 15:56:47 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:56:19 GMT"
     },
     {
       "url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
       "status": 200,
       "content_type": "application/json",
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 15:56:47 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:56:19 GMT"
     }
   ]
 }

@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "Azure Public Cloud service tags only. Sovereign clouds (Azure Government, China, Germany) are published as separate files and excluded.",
-  "generated_at": "2026-12-22T05:33:52.230771",
+  "generated_at": "2026-12-23T04:48:08.238111",
   "source_updated_at": null,
   "source": [
     "https://azservicetags.azurewebsites.net/"
   ],
-  "last_update": "2026-12-22T05:33:52.230771",
+  "last_update": "2026-12-23T04:48:08.238111",
   "ipv4": [
     {
       "address": "4.145.74.52/30",
@@ -85382,6 +85382,11 @@
       "region": ""
     },
     {
+      "address": "4.208.161.200/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
       "address": "4.220.175.224/27",
       "systemService": "AzureSecurityCenter",
       "region": ""
@@ -85538,6 +85543,26 @@
     },
     {
       "address": "4.253.63.64/26",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "9.132.115.72/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "9.132.115.96/27",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "9.132.118.8/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "9.132.118.64/27",
       "systemService": "AzureSecurityCenter",
       "region": ""
     },
@@ -86367,6 +86392,36 @@
       "region": ""
     },
     {
+      "address": "72.145.20.40/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "72.145.66.32/27",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "72.145.145.176/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "72.145.146.64/27",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "72.145.146.152/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "72.145.146.192/27",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
       "address": "72.155.32.32/27",
       "systemService": "AzureSecurityCenter",
       "region": ""
@@ -87047,7 +87102,32 @@
       "region": ""
     },
     {
+      "address": "172.129.202.160/27",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "172.151.132.128/27",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "172.151.132.160/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
       "address": "172.169.156.128/28",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "172.176.17.40/29",
+      "systemService": "AzureSecurityCenter",
+      "region": ""
+    },
+    {
+      "address": "172.176.17.64/27",
       "systemService": "AzureSecurityCenter",
       "region": ""
     },
@@ -146348,6 +146428,11 @@
     },
     {
       "address": "74.151.91.80/28",
+      "systemService": "PowerBI",
+      "region": ""
+    },
+    {
+      "address": "74.151.101.0/26",
       "systemService": "PowerBI",
       "region": ""
     },
@@ -229217,6 +229302,26 @@
       "region": "centralindia"
     },
     {
+      "address": "9.132.115.72/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "centralus"
+    },
+    {
+      "address": "9.132.115.96/27",
+      "systemService": "AzureSecurityCenter",
+      "region": "centralus"
+    },
+    {
+      "address": "9.132.118.8/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "centralus"
+    },
+    {
+      "address": "9.132.118.64/27",
+      "systemService": "AzureSecurityCenter",
+      "region": "centralus"
+    },
+    {
       "address": "20.15.210.128/26",
       "systemService": "AzureSecurityCenter",
       "region": "centralus"
@@ -229438,6 +229543,26 @@
     },
     {
       "address": "135.237.168.0/24",
+      "systemService": "AzureSecurityCenter",
+      "region": "eastus2"
+    },
+    {
+      "address": "172.151.132.128/27",
+      "systemService": "AzureSecurityCenter",
+      "region": "eastus2"
+    },
+    {
+      "address": "172.151.132.160/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "eastus2"
+    },
+    {
+      "address": "172.176.17.40/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "eastus2"
+    },
+    {
+      "address": "172.176.17.64/27",
       "systemService": "AzureSecurityCenter",
       "region": "eastus2"
     },
@@ -229982,6 +230107,11 @@
       "region": "northeurope"
     },
     {
+      "address": "4.208.161.200/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "northeurope"
+    },
+    {
       "address": "13.69.233.64/27",
       "systemService": "AzureSecurityCenter",
       "region": "northeurope"
@@ -229993,6 +230123,16 @@
     },
     {
       "address": "48.209.134.0/23",
+      "systemService": "AzureSecurityCenter",
+      "region": "northeurope"
+    },
+    {
+      "address": "72.145.20.40/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "northeurope"
+    },
+    {
+      "address": "72.145.66.32/27",
       "systemService": "AzureSecurityCenter",
       "region": "northeurope"
     },
@@ -230013,6 +230153,11 @@
     },
     {
       "address": "132.164.134.0/24",
+      "systemService": "AzureSecurityCenter",
+      "region": "northeurope"
+    },
+    {
+      "address": "172.129.202.160/27",
       "systemService": "AzureSecurityCenter",
       "region": "northeurope"
     },
@@ -230698,6 +230843,26 @@
     },
     {
       "address": "57.153.216.0/24",
+      "systemService": "AzureSecurityCenter",
+      "region": "westeurope"
+    },
+    {
+      "address": "72.145.145.176/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "westeurope"
+    },
+    {
+      "address": "72.145.146.64/27",
+      "systemService": "AzureSecurityCenter",
+      "region": "westeurope"
+    },
+    {
+      "address": "72.145.146.152/29",
+      "systemService": "AzureSecurityCenter",
+      "region": "westeurope"
+    },
+    {
+      "address": "72.145.146.192/27",
       "systemService": "AzureSecurityCenter",
       "region": "westeurope"
     },
@@ -237367,6 +237532,11 @@
       "region": "eastus2euap"
     },
     {
+      "address": "57.163.124.0/23",
+      "systemService": "AzureStorage",
+      "region": "eastus2euap"
+    },
+    {
       "address": "135.130.25.0/27",
       "systemService": "AzureStorage",
       "region": "eastus2euap"
@@ -237743,6 +237913,11 @@
     },
     {
       "address": "57.150.218.0/23",
+      "systemService": "AzureStorage",
+      "region": "germanywc"
+    },
+    {
+      "address": "57.163.136.0/23",
       "systemService": "AzureStorage",
       "region": "germanywc"
     },
@@ -238888,6 +239063,11 @@
     },
     {
       "address": "145.190.161.0/24",
+      "systemService": "AzureStorage",
+      "region": "northcentralus"
+    },
+    {
+      "address": "145.190.214.0/24",
       "systemService": "AzureStorage",
       "region": "northcentralus"
     },
@@ -240777,6 +240957,16 @@
       "region": "southeastus5"
     },
     {
+      "address": "57.163.130.0/23",
+      "systemService": "AzureStorage",
+      "region": "southeastus5"
+    },
+    {
+      "address": "57.163.132.0/23",
+      "systemService": "AzureStorage",
+      "region": "southeastus5"
+    },
+    {
       "address": "135.130.8.0/23",
       "systemService": "AzureStorage",
       "region": "southeastus5"
@@ -240788,6 +240978,11 @@
     },
     {
       "address": "135.130.76.0/23",
+      "systemService": "AzureStorage",
+      "region": "southeastus5"
+    },
+    {
+      "address": "145.190.215.0/24",
       "systemService": "AzureStorage",
       "region": "southeastus5"
     },
@@ -243087,6 +243282,11 @@
       "region": "westus2"
     },
     {
+      "address": "57.163.126.0/23",
+      "systemService": "AzureStorage",
+      "region": "westus2"
+    },
+    {
       "address": "135.130.16.0/23",
       "systemService": "AzureStorage",
       "region": "westus2"
@@ -243363,6 +243563,11 @@
     },
     {
       "address": "57.163.122.0/23",
+      "systemService": "AzureStorage",
+      "region": "westus3"
+    },
+    {
+      "address": "57.163.128.0/23",
       "systemService": "AzureStorage",
       "region": "westus3"
     },
@@ -271853,6 +272058,11 @@
     },
     {
       "address": "74.151.91.80/28",
+      "systemService": "PowerBI",
+      "region": "eastus2euap"
+    },
+    {
+      "address": "74.151.101.0/26",
       "systemService": "PowerBI",
       "region": "eastus2euap"
     },
@@ -304687,6 +304897,11 @@
       "region": "australiacentral2"
     },
     {
+      "address": "52.123.233.0/24",
+      "systemService": "",
+      "region": "australiacentral2"
+    },
+    {
       "address": "52.143.218.0/24",
       "systemService": "",
       "region": "australiacentral2"
@@ -304943,6 +305158,11 @@
     },
     {
       "address": "52.111.248.0/24",
+      "systemService": "",
+      "region": "australiacentral"
+    },
+    {
+      "address": "52.123.232.0/24",
       "systemService": "",
       "region": "australiacentral"
     },
@@ -305622,7 +305842,12 @@
       "region": "australiaeast"
     },
     {
-      "address": "40.120.179.80/30",
+      "address": "40.120.179.80/29",
+      "systemService": "",
+      "region": "australiaeast"
+    },
+    {
+      "address": "40.120.179.88/31",
       "systemService": "",
       "region": "australiaeast"
     },
@@ -306972,6 +307197,11 @@
       "region": "austriaeast"
     },
     {
+      "address": "52.123.235.0/24",
+      "systemService": "",
+      "region": "austriaeast"
+    },
+    {
       "address": "52.253.203.0/24",
       "systemService": "",
       "region": "austriaeast"
@@ -306997,7 +307227,7 @@
       "region": "austriaeast"
     },
     {
-      "address": "74.148.0.0/17",
+      "address": "74.148.0.0/16",
       "systemService": "",
       "region": "austriaeast"
     },
@@ -307212,6 +307442,11 @@
       "region": "belgiumcentral"
     },
     {
+      "address": "52.123.230.0/24",
+      "systemService": "",
+      "region": "belgiumcentral"
+    },
+    {
       "address": "57.150.194.0/23",
       "systemService": "",
       "region": "belgiumcentral"
@@ -307237,7 +307472,7 @@
       "region": "belgiumcentral"
     },
     {
-      "address": "74.152.0.0/17",
+      "address": "74.152.0.0/16",
       "systemService": "",
       "region": "belgiumcentral"
     },
@@ -308557,6 +308792,11 @@
       "region": "canadacentral"
     },
     {
+      "address": "9.173.0.0/17",
+      "systemService": "",
+      "region": "canadacentral"
+    },
+    {
       "address": "13.71.160.0/19",
       "systemService": "",
       "region": "canadacentral"
@@ -308952,17 +309192,12 @@
       "region": "canadacentral"
     },
     {
-      "address": "40.120.186.128/29",
+      "address": "40.120.186.128/27",
       "systemService": "",
       "region": "canadacentral"
     },
     {
-      "address": "40.120.186.136/30",
-      "systemService": "",
-      "region": "canadacentral"
-    },
-    {
-      "address": "40.120.186.140/31",
+      "address": "40.120.186.160/31",
       "systemService": "",
       "region": "canadacentral"
     },
@@ -311322,6 +311557,11 @@
       "region": "centraluseuap"
     },
     {
+      "address": "52.123.239.0/24",
+      "systemService": "",
+      "region": "centraluseuap"
+    },
+    {
       "address": "52.141.224.0/20",
       "systemService": "",
       "region": "centraluseuap"
@@ -311663,6 +311903,11 @@
     },
     {
       "address": "9.133.0.0/17",
+      "systemService": "",
+      "region": "centralus"
+    },
+    {
+      "address": "9.149.0.0/17",
       "systemService": "",
       "region": "centralus"
     },
@@ -314592,12 +314837,12 @@
       "region": "centralus"
     },
     {
-      "address": "57.157.46.0/29",
+      "address": "57.157.46.0/28",
       "systemService": "",
       "region": "centralus"
     },
     {
-      "address": "57.157.46.8/30",
+      "address": "57.157.46.16/29",
       "systemService": "",
       "region": "centralus"
     },
@@ -315015,6 +315260,11 @@
       "address": "193.149.72.0/21",
       "systemService": "",
       "region": "centralus"
+    },
+    {
+      "address": "9.140.0.0/17",
+      "systemService": "",
+      "region": "chilec"
     },
     {
       "address": "20.20.32.128/25",
@@ -315513,6 +315763,11 @@
     },
     {
       "address": "52.122.255.0/24",
+      "systemService": "",
+      "region": "denmarkeast"
+    },
+    {
+      "address": "52.123.234.0/24",
       "systemService": "",
       "region": "denmarkeast"
     },
@@ -317867,6 +318122,11 @@
       "region": "eastus2euap"
     },
     {
+      "address": "52.123.238.0/24",
+      "systemService": "",
+      "region": "eastus2euap"
+    },
+    {
       "address": "52.138.64.0/20",
       "systemService": "",
       "region": "eastus2euap"
@@ -318227,6 +318487,11 @@
       "region": "eastus2euap"
     },
     {
+      "address": "57.163.124.0/23",
+      "systemService": "",
+      "region": "eastus2euap"
+    },
+    {
       "address": "68.220.64.0/20",
       "systemService": "",
       "region": "eastus2euap"
@@ -318403,6 +318668,11 @@
     },
     {
       "address": "9.135.0.0/17",
+      "systemService": "",
+      "region": "eastus2"
+    },
+    {
+      "address": "9.157.128.0/17",
       "systemService": "",
       "region": "eastus2"
     },
@@ -323732,22 +324002,17 @@
       "region": "eastus3"
     },
     {
-      "address": "57.157.27.128/27",
+      "address": "57.157.27.128/26",
       "systemService": "",
       "region": "eastus3"
     },
     {
-      "address": "57.157.27.160/28",
+      "address": "57.157.27.192/27",
       "systemService": "",
       "region": "eastus3"
     },
     {
-      "address": "57.157.27.176/29",
-      "systemService": "",
-      "region": "eastus3"
-    },
-    {
-      "address": "57.157.27.184/31",
+      "address": "57.157.27.224/29",
       "systemService": "",
       "region": "eastus3"
     },
@@ -324173,6 +324438,11 @@
     },
     {
       "address": "9.133.128.0/17",
+      "systemService": "",
+      "region": "eastus"
+    },
+    {
+      "address": "9.164.0.0/17",
       "systemService": "",
       "region": "eastus"
     },
@@ -326432,22 +326702,27 @@
       "region": "eastus"
     },
     {
-      "address": "57.157.104.0/27",
+      "address": "57.157.104.0/25",
       "systemService": "",
       "region": "eastus"
     },
     {
-      "address": "57.157.104.32/28",
+      "address": "57.157.104.128/28",
       "systemService": "",
       "region": "eastus"
     },
     {
-      "address": "57.157.104.48/29",
+      "address": "57.157.104.144/29",
       "systemService": "",
       "region": "eastus"
     },
     {
-      "address": "57.157.104.56/30",
+      "address": "57.157.104.152/30",
+      "systemService": "",
+      "region": "eastus"
+    },
+    {
+      "address": "57.157.104.156/31",
       "systemService": "",
       "region": "eastus"
     },
@@ -328722,6 +328997,11 @@
       "region": "germanywc"
     },
     {
+      "address": "9.167.0.0/17",
+      "systemService": "",
+      "region": "germanywc"
+    },
+    {
       "address": "13.104.144.224/27",
       "systemService": "",
       "region": "germanywc"
@@ -329287,7 +329567,17 @@
       "region": "germanywc"
     },
     {
-      "address": "57.157.61.192/31",
+      "address": "57.157.61.192/30",
+      "systemService": "",
+      "region": "germanywc"
+    },
+    {
+      "address": "57.157.61.196/31",
+      "systemService": "",
+      "region": "germanywc"
+    },
+    {
+      "address": "57.163.136.0/23",
       "systemService": "",
       "region": "germanywc"
     },
@@ -329483,6 +329773,11 @@
     },
     {
       "address": "52.123.22.0/24",
+      "systemService": "",
+      "region": "indiasouthcentral"
+    },
+    {
+      "address": "52.123.231.0/24",
       "systemService": "",
       "region": "indiasouthcentral"
     },
@@ -330257,6 +330552,11 @@
       "region": "israelcentral"
     },
     {
+      "address": "52.123.236.0/24",
+      "systemService": "",
+      "region": "israelcentral"
+    },
+    {
       "address": "57.164.0.0/17",
       "systemService": "",
       "region": "israelcentral"
@@ -330767,7 +331067,7 @@
       "region": "italynorth"
     },
     {
-      "address": "40.120.135.120/31",
+      "address": "40.120.135.120/30",
       "systemService": "",
       "region": "italynorth"
     },
@@ -330917,7 +331217,7 @@
       "region": "italynorth"
     },
     {
-      "address": "172.133.0.0/17",
+      "address": "172.133.0.0/16",
       "systemService": "",
       "region": "italynorth"
     },
@@ -331008,6 +331308,11 @@
     },
     {
       "address": "9.129.255.192/26",
+      "systemService": "",
+      "region": "japaneast"
+    },
+    {
+      "address": "9.143.0.0/17",
       "systemService": "",
       "region": "japaneast"
     },
@@ -335167,12 +335472,12 @@
       "region": "malaysiawest"
     },
     {
-      "address": "40.120.170.64/30",
+      "address": "40.120.170.64/29",
       "systemService": "",
       "region": "malaysiawest"
     },
     {
-      "address": "40.120.170.68/31",
+      "address": "40.120.170.72/30",
       "systemService": "",
       "region": "malaysiawest"
     },
@@ -336068,6 +336373,11 @@
     },
     {
       "address": "9.129.235.128/25",
+      "systemService": "",
+      "region": "northcentralus"
+    },
+    {
+      "address": "9.164.128.0/17",
       "systemService": "",
       "region": "northcentralus"
     },
@@ -337332,6 +337642,11 @@
       "region": "northcentralus"
     },
     {
+      "address": "145.190.214.0/24",
+      "systemService": "",
+      "region": "northcentralus"
+    },
+    {
       "address": "151.206.79.128/25",
       "systemService": "",
       "region": "northcentralus"
@@ -338323,6 +338638,16 @@
     },
     {
       "address": "40.79.204.64/27",
+      "systemService": "",
+      "region": "northeurope"
+    },
+    {
+      "address": "40.81.97.156/32",
+      "systemService": "",
+      "region": "northeurope"
+    },
+    {
+      "address": "40.81.97.159/32",
       "systemService": "",
       "region": "northeurope"
     },
@@ -342842,6 +343167,11 @@
       "region": "southcentralus"
     },
     {
+      "address": "9.149.128.0/17",
+      "systemService": "",
+      "region": "southcentralus"
+    },
+    {
       "address": "13.65.0.0/16",
       "systemService": "",
       "region": "southcentralus"
@@ -344652,22 +344982,17 @@
       "region": "southcentralus"
     },
     {
-      "address": "57.157.77.0/26",
+      "address": "57.157.77.0/25",
       "systemService": "",
       "region": "southcentralus"
     },
     {
-      "address": "57.157.77.64/27",
+      "address": "57.157.77.128/28",
       "systemService": "",
       "region": "southcentralus"
     },
     {
-      "address": "57.157.77.96/29",
-      "systemService": "",
-      "region": "southcentralus"
-    },
-    {
-      "address": "57.157.77.104/30",
+      "address": "57.157.77.144/29",
       "systemService": "",
       "region": "southcentralus"
     },
@@ -347097,6 +347422,21 @@
       "region": "southeastus5"
     },
     {
+      "address": "57.157.22.120/30",
+      "systemService": "",
+      "region": "southeastus5"
+    },
+    {
+      "address": "57.163.130.0/23",
+      "systemService": "",
+      "region": "southeastus5"
+    },
+    {
+      "address": "57.163.132.0/23",
+      "systemService": "",
+      "region": "southeastus5"
+    },
+    {
       "address": "74.7.128.0/17",
       "systemService": "",
       "region": "southeastus5"
@@ -347113,6 +347453,11 @@
     },
     {
       "address": "135.130.76.0/23",
+      "systemService": "",
+      "region": "southeastus5"
+    },
+    {
+      "address": "145.190.215.0/24",
       "systemService": "",
       "region": "southeastus5"
     },
@@ -347582,22 +347927,12 @@
       "region": "spaincentral"
     },
     {
-      "address": "40.120.146.0/25",
+      "address": "40.120.146.0/24",
       "systemService": "",
       "region": "spaincentral"
     },
     {
-      "address": "40.120.146.128/26",
-      "systemService": "",
-      "region": "spaincentral"
-    },
-    {
-      "address": "40.120.146.192/28",
-      "systemService": "",
-      "region": "spaincentral"
-    },
-    {
-      "address": "40.120.146.208/31",
+      "address": "40.120.147.0/30",
       "systemService": "",
       "region": "spaincentral"
     },
@@ -347793,6 +348128,11 @@
     },
     {
       "address": "4.225.0.0/16",
+      "systemService": "",
+      "region": "swedencentral"
+    },
+    {
+      "address": "9.166.0.0/17",
       "systemService": "",
       "region": "swedencentral"
     },
@@ -348547,6 +348887,11 @@
       "region": "swedencentral"
     },
     {
+      "address": "52.123.237.0/24",
+      "systemService": "",
+      "region": "swedencentral"
+    },
+    {
       "address": "52.253.187.0/24",
       "systemService": "",
       "region": "swedencentral"
@@ -348577,12 +348922,7 @@
       "region": "swedencentral"
     },
     {
-      "address": "57.157.188.192/30",
-      "systemService": "",
-      "region": "swedencentral"
-    },
-    {
-      "address": "57.157.188.196/31",
+      "address": "57.157.188.192/29",
       "systemService": "",
       "region": "swedencentral"
     },
@@ -352297,6 +352637,11 @@
       "region": "uksouth"
     },
     {
+      "address": "57.157.41.100/31",
+      "systemService": "",
+      "region": "uksouth"
+    },
+    {
       "address": "57.163.64.0/23",
       "systemService": "",
       "region": "uksouth"
@@ -354943,6 +355288,16 @@
     },
     {
       "address": "40.79.206.0/27",
+      "systemService": "",
+      "region": "westeurope"
+    },
+    {
+      "address": "40.81.97.157/32",
+      "systemService": "",
+      "region": "westeurope"
+    },
+    {
+      "address": "40.81.97.160/32",
       "systemService": "",
       "region": "westeurope"
     },
@@ -358327,17 +358682,12 @@
       "region": "westus2"
     },
     {
-      "address": "57.157.176.0/27",
+      "address": "57.157.176.0/25",
       "systemService": "",
       "region": "westus2"
     },
     {
-      "address": "57.157.176.32/30",
-      "systemService": "",
-      "region": "westus2"
-    },
-    {
-      "address": "57.157.176.36/31",
+      "address": "57.157.176.128/31",
       "systemService": "",
       "region": "westus2"
     },
@@ -358348,6 +358698,11 @@
     },
     {
       "address": "57.163.72.0/23",
+      "systemService": "",
+      "region": "westus2"
+    },
+    {
+      "address": "57.163.126.0/23",
       "systemService": "",
       "region": "westus2"
     },
@@ -358973,6 +359328,11 @@
     },
     {
       "address": "9.129.251.128/26",
+      "systemService": "",
+      "region": "westus3"
+    },
+    {
+      "address": "9.157.0.0/17",
       "systemService": "",
       "region": "westus3"
     },
@@ -359677,32 +360037,17 @@
       "region": "westus3"
     },
     {
-      "address": "57.157.131.0/26",
+      "address": "57.157.131.0/25",
       "systemService": "",
       "region": "westus3"
     },
     {
-      "address": "57.157.131.64/27",
+      "address": "57.157.131.128/26",
       "systemService": "",
       "region": "westus3"
     },
     {
-      "address": "57.157.131.96/28",
-      "systemService": "",
-      "region": "westus3"
-    },
-    {
-      "address": "57.157.131.112/29",
-      "systemService": "",
-      "region": "westus3"
-    },
-    {
-      "address": "57.157.131.120/30",
-      "systemService": "",
-      "region": "westus3"
-    },
-    {
-      "address": "57.157.131.124/31",
+      "address": "57.157.131.192/30",
       "systemService": "",
       "region": "westus3"
     },
@@ -359733,6 +360078,11 @@
     },
     {
       "address": "57.163.122.0/23",
+      "systemService": "",
+      "region": "westus3"
+    },
+    {
+      "address": "57.163.128.0/23",
       "systemService": "",
       "region": "westus3"
     },
@@ -359818,6 +360168,11 @@
     },
     {
       "address": "145.190.62.0/24",
+      "systemService": "",
+      "region": "westus3"
+    },
+    {
+      "address": "145.190.90.0/24",
       "systemService": "",
       "region": "westus3"
     },
@@ -360643,6 +360998,16 @@
     },
     {
       "address": "40.81.0.0/20",
+      "systemService": "",
+      "region": "westus"
+    },
+    {
+      "address": "40.81.97.158/32",
+      "systemService": "",
+      "region": "westus"
+    },
+    {
+      "address": "40.81.97.161/32",
       "systemService": "",
       "region": "westus"
     },
@@ -364338,6 +364703,16 @@
     },
     {
       "address": "52.123.208.0/20",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "52.123.230.0/23",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "52.123.232.0/21",
       "systemService": "",
       "region": ""
     },
@@ -476384,6 +476759,11 @@
       "region": "australiacentral2"
     },
     {
+      "address": "2603:1063:52::/56",
+      "systemService": "",
+      "region": "australiacentral2"
+    },
+    {
       "address": "2603:1063:2001:c010::/60",
       "systemService": "",
       "region": "australiacentral2"
@@ -476525,6 +476905,11 @@
     },
     {
       "address": "2603:1061:2011:23::/64",
+      "systemService": "",
+      "region": "australiacentral"
+    },
+    {
+      "address": "2603:1063:51::/56",
       "systemService": "",
       "region": "australiacentral"
     },
@@ -477179,6 +477564,11 @@
       "region": "austriaeast"
     },
     {
+      "address": "2603:1063:54::/56",
+      "systemService": "",
+      "region": "austriaeast"
+    },
+    {
       "address": "2603:1063:13a::/56",
       "systemService": "",
       "region": "austriaeast"
@@ -477350,6 +477740,11 @@
     },
     {
       "address": "2603:1061:2011:3f::/64",
+      "systemService": "",
+      "region": "belgiumcentral"
+    },
+    {
+      "address": "2603:1063:4f::/56",
       "systemService": "",
       "region": "belgiumcentral"
     },
@@ -479114,6 +479509,11 @@
       "region": "centraluseuap"
     },
     {
+      "address": "2603:1063:57::/56",
+      "systemService": "",
+      "region": "centraluseuap"
+    },
+    {
       "address": "2603:1063:407::/56",
       "systemService": "",
       "region": "centraluseuap"
@@ -480309,17 +480709,12 @@
       "region": "centralus"
     },
     {
-      "address": "2603:1030:9:900::/60",
+      "address": "2603:1030:9:900::/59",
       "systemService": "",
       "region": "centralus"
     },
     {
-      "address": "2603:1030:9:910::/61",
-      "systemService": "",
-      "region": "centralus"
-    },
-    {
-      "address": "2603:1030:9:918::/62",
+      "address": "2603:1030:9:920::/63",
       "systemService": "",
       "region": "centralus"
     },
@@ -482380,6 +482775,11 @@
     },
     {
       "address": "2603:1063:26::/56",
+      "systemService": "",
+      "region": "eastus2euap"
+    },
+    {
+      "address": "2603:1063:56::/56",
       "systemService": "",
       "region": "eastus2euap"
     },
@@ -485029,17 +485429,17 @@
       "region": "eastus3"
     },
     {
-      "address": "2603:1061:101a:1c0::/60",
+      "address": "2603:1061:101a:1c0::/59",
       "systemService": "",
       "region": "eastus3"
     },
     {
-      "address": "2603:1061:101a:1d0::/61",
+      "address": "2603:1061:101a:1e0::/60",
       "systemService": "",
       "region": "eastus3"
     },
     {
-      "address": "2603:1061:101a:1d8::/63",
+      "address": "2603:1061:101a:1f0::/64",
       "systemService": "",
       "region": "eastus3"
     },
@@ -485065,6 +485465,11 @@
     },
     {
       "address": "2603:1061:2011:47::/64",
+      "systemService": "",
+      "region": "eastus3"
+    },
+    {
+      "address": "2603:1063:53::/56",
       "systemService": "",
       "region": "eastus3"
     },
@@ -486634,6 +487039,11 @@
       "region": "indiasouthcentral"
     },
     {
+      "address": "2603:1063:50::/56",
+      "systemService": "",
+      "region": "indiasouthcentral"
+    },
+    {
       "address": "2603:1063:2001:9020::/60",
       "systemService": "",
       "region": "indiasouthcentral"
@@ -487359,7 +487769,7 @@
       "region": "italynorth"
     },
     {
-      "address": "2603:1061:100b:1b4::/64",
+      "address": "2603:1061:100b:1b4::/63",
       "systemService": "",
       "region": "italynorth"
     },
@@ -488979,12 +489389,12 @@
       "region": "malaysiawest"
     },
     {
-      "address": "2603:1061:100d:118::/63",
+      "address": "2603:1061:100d:118::/62",
       "systemService": "",
       "region": "malaysiawest"
     },
     {
-      "address": "2603:1061:100d:11a::/64",
+      "address": "2603:1061:100d:11c::/63",
       "systemService": "",
       "region": "malaysiawest"
     },
@@ -492424,17 +492834,22 @@
       "region": "southcentralus"
     },
     {
-      "address": "2603:1030:804:6a0::/62",
+      "address": "2603:1030:804:6a0::/60",
       "systemService": "",
       "region": "southcentralus"
     },
     {
-      "address": "2603:1030:804:6a4::/63",
+      "address": "2603:1030:804:6b0::/61",
       "systemService": "",
       "region": "southcentralus"
     },
     {
-      "address": "2603:1030:804:6a6::/64",
+      "address": "2603:1030:804:6b8::/62",
+      "systemService": "",
+      "region": "southcentralus"
+    },
+    {
+      "address": "2603:1030:804:6bc::/64",
       "systemService": "",
       "region": "southcentralus"
     },
@@ -493459,12 +493874,12 @@
       "region": "southeastus5"
     },
     {
-      "address": "2603:1061:1019:130::/63",
+      "address": "2603:1061:1019:130::/62",
       "systemService": "",
       "region": "southeastus5"
     },
     {
-      "address": "2603:1061:1019:132::/64",
+      "address": "2603:1061:1019:134::/64",
       "systemService": "",
       "region": "southeastus5"
     },
@@ -493749,7 +494164,17 @@
       "region": "spaincentral"
     },
     {
-      "address": "2603:1061:1008:160::/64",
+      "address": "2603:1061:1008:160::/60",
+      "systemService": "",
+      "region": "spaincentral"
+    },
+    {
+      "address": "2603:1061:1008:170::/61",
+      "systemService": "",
+      "region": "spaincentral"
+    },
+    {
+      "address": "2603:1061:1008:178::/63",
       "systemService": "",
       "region": "spaincentral"
     },
@@ -494035,6 +494460,11 @@
     },
     {
       "address": "2603:1063:7::/56",
+      "systemService": "",
+      "region": "swedencentral"
+    },
+    {
+      "address": "2603:1063:55::/56",
       "systemService": "",
       "region": "swedencentral"
     },
@@ -501800,6 +502230,51 @@
     },
     {
       "address": "2603:1063:4e::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:4f::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:50::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:51::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:52::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:53::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:54::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:55::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:56::/56",
+      "systemService": "",
+      "region": ""
+    },
+    {
+      "address": "2603:1063:57::/56",
       "systemService": "",
       "region": ""
     },

@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-22T05:33:28.748383",
-  "source_updated_at": "2026-12-22-01-47-05",
+  "generated_at": "2026-12-23T04:47:42.607151",
+  "source_updated_at": "2026-12-23-01-47-06",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-22-01-47-05",
+  "last_update": "2026-12-23-01-47-06",
   "ipv4": [
     "1.178.1.0/24",
     "1.178.10.0/24",
@@ -4546,6 +4546,7 @@
     "32.202.236.0/23",
     "32.203.32.0/23",
     "32.203.36.0/23",
+    "32.203.38.0/23",
     "32.232.0.0/16",
     "32.236.0.0/15",
     "32.236.146.128/25",
@@ -11643,8 +11644,7 @@
     "2a05:d07f:b000::/40",
     "2a05:d07f:c000::/40",
     "2a05:d07f:e000::/40",
-    "2a05:d07f:f000::/40",
-    "2600:f0f1:18::/46"
+    "2a05:d07f:f000::/40"
   ],
   "details_ipv4": [
     {
@@ -58106,6 +58106,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "address": "32.203.38.0/23",
+      "service": "EFS",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
       "address": "13.185.168.0/23",
       "service": "EFS",
       "region": "us-east-2",
@@ -81418,10 +81424,6 @@
       "service": "AURORA_DSQL",
       "region": "us-west-2",
       "network_border_group": "us-west-2"
-    },
-    {
-      "address": "2600:f0f1:18::/46",
-      "retired_at": "2026-11-24T08:42:54.411652+00:00"
     }
   ],
   "source_http": [
@@ -81429,8 +81431,8 @@
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "status": 200,
       "content_type": "application/json",
-      "etag": "\"179c550be279f6e73d9ca3f94184ba4f\"",
-      "last_modified": "Tue, 22 Dec 2026 03:57:34 GMT"
+      "etag": "\"d172d38e4ea906b8c93fa0bebdf8380e\"",
+      "last_modified": "Wed, 23 Dec 2026 03:26:49 GMT"
     }
   ]
 }
