@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-11-27T06:43:51.365472",
+  "generated_at": "2026-12-24T04:52:57.679805",
   "source_updated_at": null,
   "source": [
     "https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json"
   ],
-  "last_update": "2026-11-27T06:43:51.365472",
+  "last_update": "2026-12-24T04:52:57.679805",
   "ipv4": [
     {
       "address": "40.233.0.0/19",
@@ -172,6 +172,10 @@
       "region": "eu-madrid-1"
     },
     {
+      "address": "178.110.64.0/18",
+      "region": "eu-madrid-1"
+    },
+    {
       "address": "79.72.20.0/23",
       "region": "eu-madrid-1"
     },
@@ -305,10 +309,6 @@
     },
     {
       "address": "134.98.128.0/19",
-      "region": "eu-amsterdam-1"
-    },
-    {
-      "address": "140.204.84.0/23",
       "region": "eu-amsterdam-1"
     },
     {
@@ -908,7 +908,15 @@
       "region": "us-chicago-1"
     },
     {
+      "address": "40.203.128.0/17",
+      "region": "us-sanjose-1"
+    },
+    {
       "address": "64.181.224.0/19",
+      "region": "us-sanjose-1"
+    },
+    {
+      "address": "129.38.128.0/19",
       "region": "us-sanjose-1"
     },
     {
@@ -1004,6 +1012,10 @@
       "region": "us-sanjose-1"
     },
     {
+      "address": "129.148.165.0/26",
+      "region": "us-sanjose-1"
+    },
+    {
       "address": "129.148.166.0/23",
       "region": "us-sanjose-1"
     },
@@ -1049,6 +1061,10 @@
     },
     {
       "address": "129.159.224.0/20",
+      "region": "ap-hyderabad-1"
+    },
+    {
+      "address": "129.203.0.0/17",
       "region": "ap-hyderabad-1"
     },
     {
@@ -1182,6 +1198,10 @@
     {
       "address": "192.29.88.0/21",
       "region": "ca-montreal-1"
+    },
+    {
+      "address": "51.170.150.0/23",
+      "region": "me-jeddah-1"
     },
     {
       "address": "79.72.0.0/20",
@@ -1389,6 +1409,18 @@
     },
     {
       "address": "80.225.80.0/20",
+      "region": "eu-milan-1"
+    },
+    {
+      "address": "84.12.8.0/21",
+      "region": "eu-milan-1"
+    },
+    {
+      "address": "84.12.16.0/20",
+      "region": "eu-milan-1"
+    },
+    {
+      "address": "84.12.32.0/19",
       "region": "eu-milan-1"
     },
     {
@@ -1634,6 +1666,10 @@
     {
       "address": "147.154.255.128/25",
       "region": "uk-london-1"
+    },
+    {
+      "address": "51.170.192.0/18",
+      "region": "eu-frankfurt-1"
     },
     {
       "address": "79.76.96.0/19",
@@ -2004,6 +2040,10 @@
       "region": "ap-mumbai-1"
     },
     {
+      "address": "170.198.0.0/16",
+      "region": "ap-mumbai-1"
+    },
+    {
       "address": "207.135.16.0/23",
       "region": "ap-mumbai-1"
     },
@@ -2137,6 +2177,10 @@
     },
     {
       "address": "84.8.72.0/22",
+      "region": "me-riyadh-1"
+    },
+    {
+      "address": "84.8.80.0/23",
       "region": "me-riyadh-1"
     },
     {
@@ -2349,6 +2393,14 @@
     },
     {
       "address": "89.168.32.0/19",
+      "region": "eu-paris-1"
+    },
+    {
+      "address": "92.7.32.0/19",
+      "region": "eu-paris-1"
+    },
+    {
+      "address": "92.7.64.0/18",
       "region": "eu-paris-1"
     },
     {
@@ -2906,6 +2958,10 @@
     {
       "address": "207.127.107.192/26",
       "region": "ap-sydney-1"
+    },
+    {
+      "address": "128.89.0.0/16",
+      "region": "us-phoenix-1"
     },
     {
       "address": "129.146.0.0/21",
@@ -4052,6 +4108,38 @@
       "region": "ap-kulai-2"
     },
     {
+      "address": "149.118.160.0/26",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.160.128/25",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.161.192/26",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.162.0/23",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.164.0/22",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.168.0/22",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.172.128/25",
+      "region": "ap-kulai-2"
+    },
+    {
+      "address": "149.118.178.0/23",
+      "region": "ap-kulai-2"
+    },
+    {
       "address": "129.38.64.0/18",
       "region": "sa-bogota-1"
     },
@@ -4466,6 +4554,154 @@
     {
       "address": "192.22.240.0/23",
       "region": "sa-riodejaneiro-2"
+    },
+    {
+      "address": "84.8.248.0/21",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "92.4.208.0/20",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.224.0/26",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.224.128/25",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.225.192/26",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.226.0/23",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.228.0/22",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.232.0/22",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.240.0/23",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "84.8.242.128/25",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "168.110.128.0/19",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.160.0/26",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.160.128/25",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.161.192/26",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.162.0/23",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.164.0/22",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.168.0/22",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.172.128/25",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "168.110.176.0/23",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "157.137.64.0/19",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.96.0/26",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.96.128/25",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.97.192/26",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.98.0/23",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.100.0/22",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.104.0/22",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.108.128/25",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "157.137.112.0/23",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "137.23.128.0/19",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "134.70.52.0/22",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.160.0/26",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.160.128/25",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.161.192/26",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.162.0/23",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.164.0/22",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.172.128/25",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "137.23.176.0/23",
+      "region": "ap-pathumthani-2"
     },
     {
       "address": "130.110.31.0/24",
@@ -5392,6 +5628,70 @@
     {
       "address": "2603:c01a:6000::/36",
       "region": "sa-riodejaneiro-2"
+    },
+    {
+      "address": "2603:c02c:4000::/35",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "2603:c002:2c00::/40",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "2603:c002:ac00::/40",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "2603:c019::/36",
+      "region": "eu-turin-1"
+    },
+    {
+      "address": "2603:c02d:c000::/35",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "2603:c002:3200::/40",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "2603:c002:b200::/40",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "2603:c019:c000::/36",
+      "region": "ap-chennai-1"
+    },
+    {
+      "address": "2603:c02f:c000::/35",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "2603:c002:3a00::/40",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "2603:c002:ba00::/40",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "2603:c01a:c000::/36",
+      "region": "us-columbus-1"
+    },
+    {
+      "address": "2603:c031:8000::/35",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "2603:c002:4100::/40",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "2603:c002:c100::/40",
+      "region": "ap-pathumthani-2"
+    },
+    {
+      "address": "2603:c01b:a000::/36",
+      "region": "ap-pathumthani-2"
     }
   ]
 }
