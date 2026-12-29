@@ -4,12 +4,12 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "",
-  "generated_at": "2026-12-28T04:47:46.383049",
-  "source_updated_at": "2026-12-27-20-37-06",
+  "generated_at": "2026-12-29T05:55:36.208614",
+  "source_updated_at": "2026-12-28-20-47-05",
   "source": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
-  "last_update": "2026-12-27-20-37-06",
+  "last_update": "2026-12-28-20-47-05",
   "ipv4": [
     "1.178.1.0/24",
     "1.178.10.0/24",
@@ -2709,6 +2709,8 @@
     "16.214.48.0/22",
     "16.214.52.0/22",
     "16.214.56.0/22",
+    "16.214.60.0/22",
+    "16.214.64.0/22",
     "16.214.8.0/22",
     "16.22.0.0/16",
     "16.22.121.0/26",
@@ -4550,6 +4552,8 @@
     "32.203.36.0/23",
     "32.203.38.0/23",
     "32.203.40.0/23",
+    "32.203.44.0/23",
+    "32.203.46.0/23",
     "32.232.0.0/16",
     "32.236.0.0/15",
     "32.236.146.128/25",
@@ -8141,7 +8145,9 @@
     "2001:3fc7:a800::/40",
     "2001:3fc7:c800::/40",
     "2001:3fc7:e800::/40",
+    "2001:3fc7:f200::/40",
     "2001:3fc7:f400::/40",
+    "2001:3fc7:f600::/40",
     "2001:3fc7:f800::/40",
     "2400:6500:0:3::/64",
     "2400:6500:0:7000::/56",
@@ -30270,6 +30276,12 @@
       "network_border_group": "eu-north-1"
     },
     {
+      "address": "16.214.64.0/22",
+      "service": "EC2",
+      "region": "eu-south-2",
+      "network_border_group": "eu-south-2"
+    },
+    {
       "address": "46.51.208.0/22",
       "service": "EC2",
       "region": "us-east-1",
@@ -33664,6 +33676,12 @@
       "service": "EC2",
       "region": "us-east-2",
       "network_border_group": "us-east-2"
+    },
+    {
+      "address": "16.214.60.0/22",
+      "service": "EC2",
+      "region": "eu-central-1",
+      "network_border_group": "eu-central-1"
     },
     {
       "address": "23.254.28.0/23",
@@ -58140,6 +58158,18 @@
       "network_border_group": "us-east-1"
     },
     {
+      "address": "32.203.44.0/23",
+      "service": "EFS",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "address": "32.203.46.0/23",
+      "service": "EFS",
+      "region": "us-east-1",
+      "network_border_group": "us-east-1"
+    },
+    {
       "address": "13.185.168.0/23",
       "service": "EFS",
       "region": "us-east-2",
@@ -63136,6 +63166,12 @@
       "network_border_group": "eu-west-2"
     },
     {
+      "address": "2001:3fc7:f600::/40",
+      "service": "EC2",
+      "region": "eusc-de-east-1",
+      "network_border_group": "eusc-de-east-1"
+    },
+    {
       "address": "2406:daeb:4000::/40",
       "service": "EC2",
       "region": "ap-northeast-1",
@@ -63920,6 +63956,12 @@
       "service": "EC2",
       "region": "eu-central-1",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "address": "2001:3fc7:f200::/40",
+      "service": "EC2",
+      "region": "eusc-de-east-1",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "address": "2400:6500:0:9::3/128",
@@ -81459,8 +81501,8 @@
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "status": 200,
       "content_type": "application/json",
-      "etag": "\"46c4a106e776f4c789aa3904242b1cdb\"",
-      "last_modified": "Sun, 27 Dec 2026 22:58:40 GMT"
+      "etag": "\"35a54876b4d32f6fe7e84605c0b9a70d\"",
+      "last_modified": "Mon, 28 Dec 2026 22:28:04 GMT"
     }
   ]
 }

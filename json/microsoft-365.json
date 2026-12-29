@@ -4,10 +4,10 @@
   "category": "cloud",
   "method": "published_list",
   "coverage_notes": "Microsoft 365 Worldwide instance endpoints ONLY. Includes Exchange, SharePoint, Skype, Common services. Does NOT include Azure service tags or general Microsoft networks.",
-  "generated_at": "2026-12-28T04:48:29.440251",
+  "generated_at": "2026-12-29T05:56:07.482259",
   "source_updated_at": "2026113000",
   "source": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-ip-web-service",
-  "last_update": "2026-12-28T04:48:29.440251",
+  "last_update": "2026-12-29T05:56:07.482259",
   "ipv4": [
     "104.146.128.0/17",
     "104.47.0.0/17",
@@ -41,8 +41,7 @@
     "52.122.0.0/15",
     "52.238.78.88/32",
     "52.244.37.168/32",
-    "52.96.0.0/14",
-    "23.103.160.0/20"
+    "52.96.0.0/14"
   ],
   "ipv6": [
     "2603:1006:1400::/40",
@@ -103,10 +102,99 @@
     "2a01:111:f100:a004::bfeb:88cf/128",
     "2a01:111:f400::/48",
     "2a01:111:f402::/48",
-    "2a01:111:f403::/48",
-    "2603:1006::/40"
+    "2a01:111:f403::/48"
   ],
   "details_ipv4": [
+    {
+      "address": "13.107.6.152/31",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "13.107.18.10/31",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "13.107.128.0/22",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "40.96.0.0/13",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "40.104.0.0/15",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "52.96.0.0/14",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "131.253.33.215/32",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "132.245.0.0/16",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "150.171.32.0/22",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "204.79.197.215/32",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
     {
       "address": "13.107.6.152/31",
       "serviceArea": "Exchange",
@@ -191,6 +279,46 @@
       "address": "40.92.0.0/15",
       "serviceArea": "Exchange",
       "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "40.107.0.0/16",
+      "serviceArea": "Exchange",
+      "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "52.100.0.0/14",
+      "serviceArea": "Exchange",
+      "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "52.238.78.88/32",
+      "serviceArea": "Exchange",
+      "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "104.47.0.0/17",
+      "serviceArea": "Exchange",
+      "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "40.92.0.0/15",
+      "serviceArea": "Exchange",
+      "category": "Allow",
       "endpointId": 10,
       "required": true,
       "tcpPorts": "25"
@@ -212,20 +340,28 @@
       "tcpPorts": "25"
     },
     {
-      "address": "52.238.78.88/32",
-      "serviceArea": "Exchange",
-      "category": "Allow",
-      "endpointId": 9,
-      "required": true,
-      "tcpPorts": "443"
-    },
-    {
       "address": "104.47.0.0/17",
       "serviceArea": "Exchange",
       "category": "Allow",
       "endpointId": 10,
       "required": true,
       "tcpPorts": "25"
+    },
+    {
+      "address": "52.112.0.0/14",
+      "serviceArea": "Skype",
+      "category": "Optimize",
+      "endpointId": 11,
+      "required": true,
+      "udpPorts": "3478,3479,3480,3481"
+    },
+    {
+      "address": "52.122.0.0/15",
+      "serviceArea": "Skype",
+      "category": "Optimize",
+      "endpointId": 11,
+      "required": true,
+      "udpPorts": "3478,3479,3480,3481"
     },
     {
       "address": "52.112.0.0/14",
@@ -377,13 +513,153 @@
       "endpointId": 64,
       "required": true,
       "tcpPorts": "443"
-    },
-    {
-      "address": "23.103.160.0/20",
-      "retired_at": "2026-11-30T06:29:41.507692+00:00"
     }
   ],
   "details_ipv6": [
+    {
+      "address": "2603:1006::/36",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2603:1016::/36",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2603:1026::/36",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2603:1036::/36",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2603:1046::/36",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2603:1056::/36",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:4::152/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:4::153/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:c::10/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:c::11/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:d::10/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:d::11/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:8f0::/46",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:900::/46",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:a92::152/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2620:1ec:a92::153/128",
+      "serviceArea": "Exchange",
+      "category": "Optimize",
+      "endpointId": 1,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
     {
       "address": "2603:1006::/36",
       "serviceArea": "Exchange",
@@ -516,6 +792,22 @@
       "address": "2a01:111:f400::/48",
       "serviceArea": "Exchange",
       "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "2a01:111:f403::/48",
+      "serviceArea": "Exchange",
+      "category": "Allow",
+      "endpointId": 9,
+      "required": true,
+      "tcpPorts": "443"
+    },
+    {
+      "address": "2a01:111:f400::/48",
+      "serviceArea": "Exchange",
+      "category": "Allow",
       "endpointId": 10,
       "required": true,
       "tcpPorts": "25"
@@ -531,11 +823,10 @@
     {
       "address": "2603:1063::/38",
       "serviceArea": "Skype",
-      "category": "Allow",
-      "endpointId": 12,
+      "category": "Optimize",
+      "endpointId": 11,
       "required": true,
-      "tcpPorts": "80,443",
-      "udpPorts": "443"
+      "udpPorts": "3478,3479,3480,3481"
     },
     {
       "address": "2603:1027::/48",
@@ -566,6 +857,15 @@
     },
     {
       "address": "2603:1057::/48",
+      "serviceArea": "Skype",
+      "category": "Allow",
+      "endpointId": 12,
+      "required": true,
+      "tcpPorts": "80,443",
+      "udpPorts": "443"
+    },
+    {
+      "address": "2603:1063::/38",
       "serviceArea": "Skype",
       "category": "Allow",
       "endpointId": 12,
@@ -867,14 +1167,10 @@
       "endpointId": 64,
       "required": true,
       "tcpPorts": "443"
-    },
-    {
-      "address": "2603:1006::/40",
-      "retired_at": "2026-11-30T06:29:41.507692+00:00"
     }
   ],
   "source_http": [
-    "https://endpoints.office.com/version/worldwide?clientrequestid=9965b666-cfd4-478b-8a32-b1b6a4a089fb",
-    "https://endpoints.office.com/endpoints/worldwide?clientrequestid=9965b666-cfd4-478b-8a32-b1b6a4a089fb"
+    "https://endpoints.office.com/version/worldwide?clientrequestid=4ce5c499-5430-4181-89a5-e8b71012d5ee",
+    "https://endpoints.office.com/endpoints/worldwide?clientrequestid=4ce5c499-5430-4181-89a5-e8b71012d5ee"
   ]
 }

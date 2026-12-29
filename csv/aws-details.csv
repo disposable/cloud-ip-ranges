@@ -3102,6 +3102,7 @@ IPv4,15.230.39.20/31,us-east-2,us-east-2,AMAZON
 IPv4,15.230.251.7/32,ap-southeast-1,ap-southeast-1,AMAZON
 IPv4,15.251.0.25/32,sa-east-1,sa-east-1,AMAZON
 IPv4,16.198.0.0/16,eu-north-1,eu-north-1,AMAZON
+IPv4,16.214.64.0/22,eu-south-2,eu-south-2,AMAZON
 IPv4,46.51.208.0/22,us-east-1,us-east-1,AMAZON
 IPv4,52.86.0.0/15,us-east-1,us-east-1,AMAZON
 IPv4,52.93.90.196/32,us-east-1,us-east-1,AMAZON
@@ -3668,6 +3669,7 @@ IPv4,15.230.222.0/24,ap-southeast-2,ap-southeast-2,AMAZON
 IPv4,16.15.56.0/23,ap-northeast-1,ap-northeast-1,AMAZON
 IPv4,16.24.0.0/16,me-south-1,me-south-1,AMAZON
 IPv4,16.58.0.0/16,us-east-2,us-east-2,AMAZON
+IPv4,16.214.60.0/22,eu-central-1,eu-central-1,AMAZON
 IPv4,23.254.28.0/23,us-south-1,us-south-1,AMAZON
 IPv4,52.93.127.95/32,cn-northwest-1,cn-northwest-1,AMAZON
 IPv4,52.93.127.148/32,ap-northeast-1,ap-northeast-1,AMAZON
@@ -8007,6 +8009,7 @@ IPv4,99.77.55.253/32,eu-south-2,eu-south-2,EC2
 IPv4,1.178.91.0/24,ap-northeast-2,ap-northeast-2,EC2
 IPv4,15.177.64.0/23,us-east-1,us-east-1,EC2
 IPv4,15.193.9.0/24,ap-northeast-2,ap-northeast-2,EC2
+IPv4,16.214.64.0/22,eu-south-2,eu-south-2,EC2
 IPv4,46.51.208.0/22,us-east-1,us-east-1,EC2
 IPv4,52.86.0.0/15,us-east-1,us-east-1,EC2
 IPv4,54.25.20.0/24,us-east-1,us-east-1,EC2
@@ -8212,6 +8215,7 @@ IPv4,15.193.172.0/22,sa-east-1,sa-east-1,EC2
 IPv4,16.15.56.0/23,ap-northeast-1,ap-northeast-1,EC2
 IPv4,16.24.0.0/16,me-south-1,me-south-1,EC2
 IPv4,16.58.0.0/16,us-east-2,us-east-2,EC2
+IPv4,16.214.60.0/22,eu-central-1,eu-central-1,EC2
 IPv4,23.254.28.0/23,us-south-1,us-south-1,EC2
 IPv4,52.94.248.112/28,eu-central-1,eu-central-1,EC2
 IPv4,155.146.144.0/20,us-west-2-wl1-den-wlz-1,us-west-2,EC2
@@ -10480,6 +10484,8 @@ IPv4,32.202.232.0/23,us-east-1,us-east-1,EFS
 IPv4,32.202.234.0/23,us-east-1,us-east-1,EFS
 IPv4,32.203.38.0/23,us-east-1,us-east-1,EFS
 IPv4,32.203.40.0/23,us-east-1,us-east-1,EFS
+IPv4,32.203.44.0/23,us-east-1,us-east-1,EFS
+IPv4,32.203.46.0/23,us-east-1,us-east-1,EFS
 IPv4,13.185.168.0/23,us-east-2,us-east-2,EFS
 IPv4,77.112.112.0/22,us-east-2,us-east-2,EFS
 IPv4,77.112.12.0/22,us-east-2,us-east-2,EFS
@@ -11402,6 +11408,7 @@ IPv6,2620:107:4000:7000::/56,us-east-1,us-east-1,AMAZON
 IPv6,2620:107:4000:901b::/64,us-east-1,us-east-1,AMAZON
 IPv6,2a05:d030:c000::/40,eu-west-2,eu-west-2,AMAZON
 IPv6,2a05:d079:c000::/40,eu-west-2,eu-west-2,AMAZON
+IPv6,2001:3fc7:f600::/40,eusc-de-east-1,eusc-de-east-1,AMAZON
 IPv6,2406:daeb:4000::/40,ap-northeast-1,ap-northeast-1,AMAZON
 IPv6,2600:1f11:c000::/36,us-west-2,us-west-2,AMAZON
 IPv6,2600:1f38:800::/40,us-south-1,us-south-1,AMAZON
@@ -11533,6 +11540,7 @@ IPv6,2600:f0f3:f010:3700::/56,us-west-2-lax-1,us-west-2,AMAZON
 IPv6,2606:7b40:1a4c:c000::/60,eu-south-1,eu-south-1,AMAZON
 IPv6,2620:107:4000:4701::/64,us-east-2,us-east-2,AMAZON
 IPv6,2a05:d074:b000::/40,eu-central-1,eu-central-1,AMAZON
+IPv6,2001:3fc7:f200::/40,eusc-de-east-1,eusc-de-east-1,AMAZON
 IPv6,2400:6500:0:9::3/128,ap-southeast-3,ap-southeast-3,AMAZON
 IPv6,2404:c2c0:f300::/40,cn-northwest-1,cn-northwest-1,AMAZON
 IPv6,2406:daa0:4800::/40,ap-southeast-7,ap-southeast-7,AMAZON
@@ -15487,6 +15495,7 @@ IPv6,2606:f40:fffe::/48,us-east-1,us-east-1,EC2
 IPv6,2606:7b40:1000:72d0::/60,us-west-2,us-west-2,EC2
 IPv6,2606:7b40:1a47:4000::/60,ap-southeast-2,ap-southeast-2,EC2
 IPv6,2a05:d030:c000::/40,eu-west-2,eu-west-2,EC2
+IPv6,2001:3fc7:f600::/40,eusc-de-east-1,eusc-de-east-1,EC2
 IPv6,2406:daeb:4000::/40,ap-northeast-1,ap-northeast-1,EC2
 IPv6,2600:1f11:c000::/36,us-west-2,us-west-2,EC2
 IPv6,2600:1f38:800::/40,us-south-1,us-south-1,EC2
@@ -15597,6 +15606,7 @@ IPv6,2600:f0f0:5534::/48,ap-northeast-1,ap-northeast-1,EC2
 IPv6,2600:f0f3:f010:3700::/56,us-west-2-lax-1,us-west-2,EC2
 IPv6,2606:7b40:1a4c:c000::/60,eu-south-1,eu-south-1,EC2
 IPv6,2a05:d074:b000::/40,eu-central-1,eu-central-1,EC2
+IPv6,2001:3fc7:f200::/40,eusc-de-east-1,eusc-de-east-1,EC2
 IPv6,2404:c2c0:f300::/40,cn-northwest-1,cn-northwest-1,EC2
 IPv6,2406:daba:2000::/40,ap-northeast-2,ap-northeast-2,EC2
 IPv6,2600:f0f0:85::/48,us-west-2,us-west-2,EC2
