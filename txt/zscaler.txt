@@ -1,7 +1,7 @@
 # provider: Zscaler
 # category: cloud
 # source: https://config.zscaler.com/api/zscaler.net/hubs/cidr/json/required, https://config.zscaler.com/api/zscaler.net/hubs/cidr/json/recommended
-# last_update: 2026-12-15T18:19:10.936633
+# last_update: 2026-12-31T05:00:02.980182
 
 101.2.192.0/18
 101.2.220.0/23
@@ -143,6 +143,7 @@
 220.42.65.0/24
 220.42.66.0/23
 220.42.72.0/22
+220.42.92.0/22
 220.43.0.0/16
 64.74.126.64/26
 70.39.159.0/24
