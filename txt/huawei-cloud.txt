@@ -1,7 +1,7 @@
 # provider: Huawei Cloud
 # category: cloud
 # source: RADB::AS-HUAWEI, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS55990, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS131444, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS136907, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS141180, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS206204, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS206798, https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS265443
-# last_update: 2026-12-31T05:01:34.821398
+# last_update: 2027-01-01T05:24:00.852134
 
 1.178.32.0/20
 1.178.48.0/20
@@ -926,7 +926,6 @@
 80.238.164.0/24
 80.238.165.0/24
 80.238.168.0/22
-80.238.168.0/24
 80.238.169.0/24
 80.238.170.0/24
 80.238.171.0/24
@@ -1108,21 +1107,21 @@
 2409:27fe::/33
 2410:7000::/20
 2801:80:e0::/48
-148.145.230.0/23
-148.145.232.0/23
-148.145.228.0/23
 101.46.252.0/24
 148.145.236.0/23
 182.160.58.0/24
 182.160.59.0/24
 182.160.62.0/24
+80.238.168.0/24
+148.145.230.0/23
+148.145.232.0/23
+148.145.228.0/23
 60.201.0.0/16
 60.202.0.0/16
-159.138.72.0/23
-121.71.0.0/16
 114.115.128.0/18
 114.116.96.0/19
 122.9.0.0/19
+121.71.0.0/16
 114.115.224.0/19
 114.116.32.0/19
 114.116.128.0/19
@@ -1133,3 +1132,4 @@
 116.63.0.0/19
 114.116.192.0/19
 114.116.64.0/19
+159.138.72.0/23
